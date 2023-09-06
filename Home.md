@@ -7,5 +7,5 @@ This wiki will cover the capstone brainstorming, development, and execution proc
 
 Here you can find quick access to different stages of my Capstone Development process
 
-# Brainstorming
+## Brainstorming
 - [[Topic Ideas]]
