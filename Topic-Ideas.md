@@ -5,8 +5,8 @@ Idea List:
 - Placeholder
 - Placeholder
 
-# IDEA 1
+# Bug Tracking
 
-# IDEA 2
+# Security Information and Event Management(SIEM) System
 
-# IDEA 3
+# Traffic-based Continuous Asset Inventory
