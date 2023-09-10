@@ -50,6 +50,7 @@ I find myself to be interested in pursuing a career in the defensive side of cyb
   - Include a suggestions tab to include suggestions for how to  increase systems security based on the SIEM system analysis.
 
 
+
 # Traffic-based Continuous Asset Inventory
 ## Overview:
 A Traffic-based Continuous Asset Inventory keeps track of assets in an enterprise, or organization. Assets could include things such as devices, applications, services, and more. This is important because knowing what you have and when you got it can be an important security practice.
