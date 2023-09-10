@@ -17,18 +17,18 @@ I think it is important to keep track of issues with systems, especially in an e
 - Web Server(Linux)
 - User machines(Windows or Linux)
 - Development of a User Interface in order to interact with the bug tracking system
-Most likely a web interface, which would have account login. There would be user login and admin logins.
-Users would be able to report bugs, where admins would be able to view reported bugs.
-A database that contains users for the web interface and recorded bugs.
-The bug tracking system will rank bugs on severity.
-In the administrator account view, bugs will appear like in a ticketing system and will have statuses, such as:
-Active
-In Progress
-Test
-Verified
-Closed
-Reopened
-Optional: Implement security to prevent exploitation of XSS, Command Injection, etc. on the web server
+  - Most likely a web interface, which would have account login. There would be user login and admin logins.
+  - Users would be able to report bugs, where admins would be able to view reported bugs.
+- A database that contains users for the web interface and recorded bugs.
+- The bug tracking system will rank bugs on severity.
+- In the administrator account view, bugs will appear like in a ticketing system and will have statuses, such as:
+  - Active
+  - In Progress
+  - Test
+  - Verified
+  - Closed
+  - Reopened
+- Optional: Implement security to prevent exploitation of XSS, Command Injection, etc. on the web server
 
 
 
