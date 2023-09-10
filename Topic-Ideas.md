@@ -1,4 +1,4 @@
-This page includes potential capstone topics and brief explanations the topics.
+This page includes potential capstone topics and brief explanations of the topics.
 
 Topic Idea List:
 - [Bug Tracking](https://github.com/Zacham17/CNCS-Capstone/wiki/Topic-Ideas#bug-tracking)
