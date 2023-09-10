@@ -12,7 +12,7 @@ Simply put, Bug Tracking is the process of logging bugs and errors in software a
 ## Why I’m Interested:
 I think it is important to keep track of issues with systems, especially in an environment where a lot of people use said systems, but sometimes it can be difficult to find bugs individually and fix them. Bug Tracking is a good solution to this problem, as it lets users help report bugs, which can save a lot of time finding them. I am interested in developing a bug tracking system because it could be beneficial to anyone who chooses to use it.
 
-## What this will Involve:
+## Features/Objectives:
 - Virtual Machines will be needed for testing
 - Web Server(Linux)
 - User machines(Windows or Linux)
@@ -40,7 +40,7 @@ A Security Information and Event Management System(SIEM) System is a tool that i
 ## Why I’m Interested:
 I find myself to be interested in pursuing a career in the defensive side of cybersecurity over the offensive side. Developing a SIEM system is a defensive measure that covers a lot of bases, so I think developing one would not only be useful, but also fun and challenging.
 
-## What this will Involve:
+## Features/Objectives:
 - Virtual Machines will be needed to create a testing environment
 - Development of a User Interface in order to interact with the SIEM system
 - A database to store logged events and SIEM users.
@@ -58,7 +58,7 @@ A Traffic-based Continuous Asset Inventory keeps track of assets in an enterpris
 ## Why I’m Interested:
 I think knowing more about Traffic-Based Continuous Asset Inventory could be very useful in my future. Most companies and organizations would find such a system very useful, which is why I think knowing more about Traffic-based continuous asset inventory would be useful. 
 
-## What this will Involve:
+## Features/Objectives:
 - Virtual Machines will be needed for testing
 - Development of a User Interface in order to interact with the asset inventory system.
 - A database to keep track of recorded assets
