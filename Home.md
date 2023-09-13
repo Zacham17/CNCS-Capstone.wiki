@@ -9,3 +9,4 @@ Here you can find quick access to different stages of my Capstone Development pr
 
 ## Brainstorming
 - [[Topic Ideas]]
+- [[Topic Decomposition - Bug Tracking System]]
