@@ -21,4 +21,31 @@ A ticketing API may be used for the Bug Tracking System. A contender for this is
 
 
 # Database
+A database will be used to store users for the bug tracking system. It will also store information for the Web Portal, including bug information. Potential databases to be used include Postgres, MySQL, and MariaDB.
+- Postgres
+- MySQL
+- MariaDB
+
+# Access Control
+There will be access control methods set in place on the web portal for the bug tracking system. 
+
+
+## Authentication
+Initial sign in credentials and two factor authentication will be used for web portal sign in. There will be credentials for each user.
+
+## Authorization
+Security groups will be used for authentication. Groups will include an administrators group and a users group.
+
+## Bug Reporting
+Users will be able to report bugs. Both admin and basic users will have this ability
+
+## Bug Management
+Administrators will have the ability to view all reported bugs and work on fixing them, and updating bug statuses.
+
+### Bug Severity and Status
+Bugs will be ranked on severity so administrators can prioritize fixing more urgent bugs. Severity rankings will include, Minor, Moderate, Severe, and Critical. Bugs will also be assigned a status. The statuses will be active, in progress, test, verified, and closed.
+
+
+
+
 
