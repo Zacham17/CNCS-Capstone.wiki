@@ -1,4 +1,4 @@
-| # | Citation |
+|  | Citation |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| 1  | Content Cell  |
+| 2  | Content Cell  |
