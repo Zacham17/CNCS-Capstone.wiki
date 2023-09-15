@@ -16,5 +16,8 @@ The following table explores resources that I will be referencing for the my Bug
 |  | This reference is an overview of bug tracking and reporting systems and I will be referencing it throughout my development process.|
 | **7**  | Harry S. Delugach. 2007. An evaluation of the pragmatics of web-based bug tracking tools. In Proceedings of the 2nd international conference on Pragmatic web (ICPW '07). Association for Computing Machinery, New York, NY, USA, 49–55. https://doi.org/10.1145/1324237.1324243, https://dl.acm.org/doi/pdf/10.1145/1324237.1324243   |
 |  | This source explores web-based bug tracking tools and will help me understand what standards to follow |
+| **8**  | Yuan Jiang, Pengcheng Lu, Xiaohong Su, Tiantian Wang, LTRWES: A new framework for security bug report detection, Information and Software Technology, Volume 124, 2020, https://doi.org/10.1016/j.infsof.2020.106314, https://www.sciencedirect.com/science/article/pii/S0950584920300665  |
+|  | This source regards bug tracking for security systems, which is something that I would like my system to focus on |
+
 
 
