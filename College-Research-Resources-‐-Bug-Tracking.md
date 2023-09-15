@@ -1,3 +1,5 @@
+The following table explores resources that I will be referencing for the my Bug Tracking System Process.
+
 |  | Citation |
 | ------------- | ------------- |
 | **1**  | N. Jalbert and W. Weimer, "Automated duplicate detection for bug tracking systems," in 2008 IEEE International Conference on Dependable Systems & Networks With FTCS and DCC (DSN), Anchorage, AK, 2008 pp.https://doi.ieeecomputersociety.org/10.1109/DSN.2008.4630070  |
