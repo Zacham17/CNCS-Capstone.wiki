@@ -18,7 +18,7 @@ The following table explores resources that I will be referencing for the my Bug
 |  | This source explores web-based bug tracking tools and will help me understand what standards to follow |
 | **8**  | Yuan Jiang, Pengcheng Lu, Xiaohong Su, Tiantian Wang, LTRWES: A new framework for security bug report detection, Information and Software Technology, Volume 124, 2020, https://doi.org/10.1016/j.infsof.2020.106314, https://www.sciencedirect.com/science/article/pii/S0950584920300665  |
 |  | This source regards bug tracking for security systems, which is something that I would like my system to focus on |
-| ****  | Shopov, Bogomil. Implement Client-side Bug Reporting with UserSnap. 2014. https://web.archive.org/web/20141113131614/http://www.sitepoint.com/implement-client-side-bug-reporting-usersnap/ |
+| **9**  | Shopov, Bogomil. Implement Client-side Bug Reporting with UserSnap. 2014. https://web.archive.org/web/20141113131614/http://www.sitepoint.com/implement-client-side-bug-reporting-usersnap/ |
 |  | This source gives an example on how to develop a client-side bug reporting system, which is what my project will involve |
 
 
