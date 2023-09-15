@@ -12,4 +12,4 @@ Here you can find quick access to different stages of my Capstone Development pr
 - [[Topic Decomposition - Bug Tracking System]]
 
 ## Research
-- [[College Research Resources]]
+- [Bug Tracking - College Research Resources](https://github.com/Zacham17/CNCS-Capstone/wiki/College-Research-Resources-%E2%80%90-Bug-Tracking)
