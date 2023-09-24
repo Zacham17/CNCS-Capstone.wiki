@@ -12,8 +12,7 @@ The following table explores resources that I will be referencing for the my Tic
 | 5 | Rachmawati, Eka, M. Kom, and M. Kom. "Web-Based Ticketing System Helpdesk Application Using CodeIgniter Framework (Case Study: PT Commonwealth Life)." International Journal of Computer Science and Mobile Computing 7.12 (2018): 29-41. https://tinyurl.com/bdh3dxyj |
 | | This resource is a project entailing a web-based ticketing system. This will be referenced when building the web-based ticketing system for this project. |
 
-### Precious References for Bug Tracking
-
+### Previous References for Bug Tracking
 Since this project has evolved from the Bug Tracking System Project, the resources for it may still prove useful. The resources that were for the Bug Tacking System project can be found in the table below.
 
 |  | Citation |
