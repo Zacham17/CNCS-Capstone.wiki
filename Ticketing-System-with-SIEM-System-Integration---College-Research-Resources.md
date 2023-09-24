@@ -1,24 +1,17 @@
 The following table explores resources that I will be referencing for the my Ticketing System with SIEM System Integration Project. 
 |  | Citation |
 | ------------- | ------------- |
-| 1 | |
-| | |
-| 2 | |
-| | |
-| 3 | |
-| | |
-| 4 | |
-| | |
-| 5 | |
-| | |
-| 6 | |
-| | |
-| 7 | |
-| | |
-| 8 | |
-| | |
-| 9 | |
-| | |
+| 1 | Lutz, Martin. May 10 2023. Maximizing SOC Efficiency: The Power of Ticketing Systems and SIEM Integration. LinkedIn. https://www.linkedin.com/pulse/maximizing-soc-efficiency-power-ticketing-systems-siem-martin-lutz#:~:text=Integrating%20a%20ticketing%20system%20with,overall%20effectiveness%20of%20the%20SOC. |
+| | This article will help me develop reasoning behind the project and identify objectives and tasks to focus on. |
+| 2 | Mokalled, H. , Catelli, R. , Casola, V. , Debertol, D. , Meda, E. and Zunino, R. (2020) The Guidelines to Adopt an Applicable SIEM Solution. Journal of Information Security, 11, 46-70. doi: [10.4236/jis.2020.111003](https://doi.org/10.4236/jis.2020.111003). https://www.scirp.org/journal/paperinformation.aspx?paperid=97094 |
+| | This resource will prove useful when implementing the SIEM system and adding it to the ticketing system. |
+| 3 | Trost, Ryan. 2018. Threat Intelligence Platform, SIEM, or Ticketing System: What's the Difference?, ThreatQuotient, https://www.threatq.com/documentation/threatquotient-tip-v-siem-v-ticketing-international.pdf |
+| | This resource compares and contrasts SIEM Systems and Ticketing systems. I will use the information to identify focus points on integration between the two. |
+| 4 | IBM. What is SIEM?, IBM https://www.ibm.com/topics/siem |
+| | This article explains SIEM and its purposes and uses. I will reference this source when implementing the SIEM system  |
+| 5 | Rachmawati, Eka, M. Kom, and M. Kom. "Web-Based Ticketing System Helpdesk Application Using CodeIgniter Framework (Case Study: PT Commonwealth Life)." International Journal of Computer Science and Mobile Computing 7.12 (2018): 29-41. https://tinyurl.com/bdh3dxyj |
+| | This resource is a project entailing a web-based ticketing system. This will be referenced when building the web-based ticketing system for this project. |
+
 
 Since this project has evolved from the Bug Tracking System Project, the resources for it may still prove useful. The resources that were for the Bug Tacking System project can be found in the table below.
 
