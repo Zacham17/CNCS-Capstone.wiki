@@ -1,4 +1,24 @@
 The following table explores resources that I will be referencing for the my Ticketing System with SIEM System Integration Project. 
+|  | Citation |
+| ------------- | ------------- |
+| 1 | |
+| | |
+| 2 | |
+| | |
+| 3 | |
+| | |
+| 4 | |
+| | |
+| 5 | |
+| | |
+| 6 | |
+| | |
+| 7 | |
+| | |
+| 8 | |
+| | |
+| 9 | |
+| | |
 
 Since this project has evolved from the Bug Tracking System Project, the resources for it may still prove useful. The resources that were for the Bug Tacking System project can be found in the table below.
 
