@@ -1,5 +1,5 @@
 ## NOTE:
-This topic was enhanced to include a ticketing system. Please see the Topic Decomposition for [Ticketing System with SIEM System Integration]().
+This topic was enhanced to include a ticketing system. Please see the Topic Decomposition for [Ticketing System with SIEM System Integration](https://github.com/Zacham17/CNCS-Capstone/wiki/Topic-Decomposition---Ticketing-System-with-SIEM-System-Integration).
 
 # Mindmap
 ![image](https://github.com/Zacham17/CNCS-Capstone/assets/70924115/db11f59f-fccb-47cd-bb56-87a48ebe5a3b)
