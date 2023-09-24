@@ -1,4 +1,6 @@
-The following table explores resources that I will be referencing for the my Ticketing System with SIEM System Integration Project.
+The following table explores resources that I will be referencing for the my Ticketing System with SIEM System Integration Project. 
+
+Since this project has evolved from the Bug Tracking System Project, the resources for it may still prove useful. The resources that were for the Bug Tacking System project can be found in the table below.
 
 |  | Citation |
 | ------------- | ------------- |
