@@ -14,6 +14,7 @@ Here you can find quick access to different stages of my Capstone Development pr
 
 ## Research
 - [Bug Tracking - College Research Resources](https://github.com/Zacham17/CNCS-Capstone/wiki/College-Research-Resources-%E2%80%90-Bug-Tracking)
+- [[Ticketing System with SIEM System Integration - College Research Resources]]
 
 ## Projects
 - [[Design Project 1 Complete]]
