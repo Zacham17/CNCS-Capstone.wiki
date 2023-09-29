@@ -11,4 +11,5 @@ The status of the discrete tasks for this project can be found in the Capstone P
 The following links lead to useful pages relating to this milestone.
 
 - [[Design Project 1 Complete Meeting Debrief]]
+- [[Design Project 1 Complete Weekly Reflections]]
 
