@@ -17,4 +17,4 @@ Here you can find quick access to different stages of my Capstone Development pr
 - [Ticketing System with SIEM System Integration - College Research Resources](https://github.com/Zacham17/CNCS-Capstone/wiki/Ticketing-System-with-SIEM-System-Integration---College-Research-Resources)
 
 ## Milestones
-- [Design Project 1 Complete](https://github.com/Zacham17/CNCS-Capstone/milestone/1)
+- [[Design Project 1 Complete]]
