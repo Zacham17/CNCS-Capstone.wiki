@@ -30,7 +30,7 @@ The following list contains newly learned information from the meeting.
 
 ### What Needs to be Done:
 The following list contains new action items that were spoken about that are to be worked on by the end of the Design Project 1 milestone.
-- Weekly Goal Creation
+- Weekly Self Check-Ins
 - Slide Presentation Template creation
 - Get to a good point where I can stop and analyze my progress
 - Weekly Reflections during each milestone
