@@ -42,3 +42,5 @@ Additionally, a basic environment was built in VMWare with the following:
 - Database Server: Ubuntu Linux 22.04 Server
 - Host System: Windows 10 Pro 
 
+Choosing a ticketing system and SIEM System, as well as creating a project action plan have been moved into the next project, as those tasks will require more insight and research before being completed. I don't want to choose a ticketing system or SIEM system too early in the chance that other already chosen systems and software need to be changed.
+
