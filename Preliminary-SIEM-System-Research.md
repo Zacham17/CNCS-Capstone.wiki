@@ -10,6 +10,7 @@ This content of this page contains research done on various SIEM systems. This r
 | Compatible with multiple platforms                                          | No monitoring dashboard                            |
 | Real time system alerts                                                     |                                                    |
 | Log analysis accepts them in various formats including PostgreSQL and MySQL |                                                    |
+
 Resources: 
 - https://www.trustradius.com/products/ossec/reviews?qs=pros-and-cons#reviews 
 - https://cloudinfrastructureservices.co.uk/top-10-best-free-open-source-cyber-security-tools/ 
@@ -34,7 +35,7 @@ OSSEC Usage Resources:
 | Free and Open Source                                                                                    | Scaling challenged                                         |
 | Real time data analysis and visualization                                                               |                                                            |
 
-Research:
+Resources:
 - https://www.gologica.com/elearning/pros-and-cons-of-elk-stack/ 
 - https://aws.amazon.com/what-is/elk-stack/#:~:text=Often%20referred%20to%20as%20Elasticsearch,%2C%20security%20analytics%2C%20and%20more. 
 - https://www.chaossearch.io/blog/elk-stack-pros-and-cons 
