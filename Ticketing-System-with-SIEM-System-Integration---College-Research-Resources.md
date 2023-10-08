@@ -11,6 +11,18 @@ The following table explores resources that I will be referencing for the my Tic
 | | This article explains SIEM and its purposes and uses. I will reference this source when implementing the SIEM system  |
 | 5 | Rachmawati, Eka, M. Kom, and M. Kom. "Web-Based Ticketing System Helpdesk Application Using CodeIgniter Framework (Case Study: PT Commonwealth Life)." International Journal of Computer Science and Mobile Computing 7.12 (2018): 29-41. https://tinyurl.com/bdh3dxyj |
 | | This resource is a project entailing a web-based ticketing system. This will be referenced when building the web-based ticketing system for this project. |
+| 6 | DigitalOcean. "How To Install MariaDB on Ubuntu 22.04". https://www.digitalocean.com/community/tutorials/how-to-install-mariadb-on-ubuntu-22-04 |
+| | This resource installation steps for MariaDB. It will be used as a guidepoint for MariaDB installations |
+| 7 | MariaDB. "MariaDB Basics". https://mariadb.com/kb/en/mariadb-basics/ |
+| | This resource contains basic information on usage for MariaDB. It will be used as a guidepoint for MariaDB usage. |
+| 8 | LinuxTuto. 2022. "How to Install Django with Apache on Ubuntu 22.04". https://www.linuxtuto.com/how-to-install-django-with-apache-on-ubuntu-22-04/ |
+| | This resource installation steps for Django. It will be used as a guidepoint for Django installations |
+| 9 | Berkeley. "Learn Django". https://bootcamp.berkeley.edu/resources/coding/learn-django/ |
+| | This resource contains basic information on usage for Django. It will be used as a guidepoint for Django usage. |
+
+
+
+***
 
 ### Previous References for Bug Tracking
 Since this project has evolved from the Bug Tracking System Project, the resources for it may still prove useful. The resources that were for the Bug Tacking System project can be found in the table below.
