@@ -5,6 +5,8 @@ A list of the objectives and task for this milestone can be found [here](https:/
 
 The status of the discrete tasks for this project can be found in the Capstone Project board, found [here](https://github.com/users/Zacham17/projects/1/views/1).
 
+Overall research for this capstone project can be found [here](https://github.com/Zacham17/CNCS-Capstone/wiki/Ticketing-System-with-SIEM-System-Integration---College-Research-Resources)
+
 ***
 
 ## Deliverable Statement:
