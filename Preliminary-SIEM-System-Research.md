@@ -25,6 +25,14 @@ OSSEC Usage Resources:
 
 # ELK(Elasticsearch, Logstash, Kibana) Stack
 ## Pros and Cons
+| PROS                                                                                                    | CONS                                                       |
+| ------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| Combines functionality of various tools, including Beats, Filebeat, Packetbeat, Metricbeat, and Topbeat | Complex Management and implementation.                     |
+| Search and indexing capabilities                                                                        | Higher than average resource requirements                  |
+| Can easily digest data from multiple sources                                                            | Reported stability and uptime issues                       |
+| Prebuilt Filters                                                                                        | Vast amounts of data can lead to data usability challenges |
+| Free and Open Source                                                                                    | Scaling challenged                                         |
+| Real time data analysis and visualization                                                               |                                                            |
 
 Research:
 - https://www.gologica.com/elearning/pros-and-cons-of-elk-stack/ 
