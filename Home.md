@@ -18,3 +18,4 @@ Here you can find quick access to different stages of my Capstone Development pr
 
 ## Milestones
 - [[Design Project 1 Complete]]
+- [[Design Project 2 Complete]]
