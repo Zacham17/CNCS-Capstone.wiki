@@ -1,5 +1,5 @@
 # Overview
-The Design Project 2 Capstone is the first sprint of capstone design. This milestone includes initial objectives and discrete tasks to be completed.
+The Design Project 2 Capstone is the second sprint of capstone design. This milestone builds off of milestone 1 and focuses on testing different aspects of the capstone project for future use and documenting any findings.
 
 A list of the objectives and task for this milestone can be found [here](https://github.com/Zacham17/CNCS-Capstone/milestone/2).
 
@@ -17,7 +17,8 @@ Theses are the following goals for the Design Project 2 Milestone:
 
 
 ## Progress and Quick Access Links:
-The following links lead to useful pages relating to this milestone.
+The following links lead to useful pages relating to this milestone. This section will be updated as more progress is made:
 
 
 ## Outcomes
+This section will be updated as milestone progress increases.
