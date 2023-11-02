@@ -26,6 +26,7 @@ Theses are the following goals for the Design Project 2 Milestone:
 The following links lead to useful pages relating to this milestone. This section will be updated as more progress is made:
 - [Project Kanban Board](https://github.com/users/Zacham17/projects/1/views/1)
 - [Milestone Tasks](https://github.com/Zacham17/CNCS-Capstone/milestone/2)
+- [[Design Project 2 Complete Weekly Reflections]]
 
 
 ## Outcomes
