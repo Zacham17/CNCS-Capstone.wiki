@@ -27,6 +27,7 @@ The following links lead to useful pages relating to this milestone. This sectio
 - [Project Kanban Board](https://github.com/users/Zacham17/projects/1/views/1)
 - [Milestone Tasks](https://github.com/Zacham17/CNCS-Capstone/milestone/2)
 - [[Design Project 2 Complete Weekly Reflections]]
+- [[Design Project 2 Complete Meeting Debrief]]
 
 
 ## Outcomes
