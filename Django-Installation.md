@@ -25,4 +25,4 @@ cd ~/newproject```
 7. Install Django from within the active virtual environment
 ```pip install django```
 
-Django should now be successfully installed in the system. A guide for developing a basic ticketing system using Django can be found [here]().
+Django should now be successfully installed in the system. A guide for developing a basic ticketing system using Django can be found [here](https://github.com/Zacham17/CNCS-Capstone/wiki/Basic-Ticketing-System-in-Django).
