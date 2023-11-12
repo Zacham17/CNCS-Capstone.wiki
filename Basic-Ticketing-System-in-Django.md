@@ -60,5 +60,151 @@ python3 manage.py migrate
 9. Create an administrative user for the ticketing system.
 ```python3 manage.py createsuperuser```
 
-10. Run the server using ```python3 manage.py runserver```. This runs the application on localhost port 8000 only. To run the application on another interface, you can specify using the following syntax: ```python3 manage.py runserver [DJANGO_HOST_IP]:[HOST_PORT]```
+10. Now that an administrative interface has been configured, a more public interface can be configured. To start edit the ticketApp/urls.py file by adding the following code:
+```
+from django.urls import path
+from . import views
+urlpatterns = [
+    path('', views.index, name='index'),
+    path('ticket/<int:ticket_id>', views.ticket_by_id, name='ticket_by_id')
+]
+```
+
+11. The ticketSite/urls.py file also needs to be configured. Add the following code to the file:
+```
+from django.contrib import admin
+from django.urls import path, include
+urlpatterns = [
+    path('', include("ticketApp.urls")),
+    path('admin/', admin.site.urls),
+]
+```
+
+12. Views need to be defined in order for users to actually be able to navigate to the specified URLs. The following code needs to be added to ticketApp/views.py
+```
+from django.shortcuts import render
+from .models import Ticket
+from django.http import HttpResponse
+
+def index(request):
+ tickets = Ticket.objects.order_by('-created_at')[:5]
+ return render(request,'index.html', {'tickets': tickets})
+def ticket_by_id(request, ticket_id):
+ ticket = Ticket.objects.get(pk=ticket_id)
+ return render(request, 'ticket_by_id.html', {'ticket':ticket})
+```
+
+13. Create a directory to store templates for the application to reference.
+```mkdir ticketApp/templates```
+
+14. Create html files within the created ticketApp/templates directory. The template names and associated code are as follows:
+**base.html**
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>{% block title %}Tickets{% endblock %}</title>
+  {% load static %}
+  <link rel="stylesheet" type="text/css" href="{% static 'css/style.css' %}">
+</head>
+<body>
+  <div class="header">
+    <a class="logo">Ticketing System</a>
+    <div class="header-right">
+      <a href="{% url 'index' %}"" class=sel>Tickets</a>
+      <a href="/admin/" class=sel>Admin Site</a>
+    </div>
+  </div>
+   <div id="body">
+   {% block content %}{% endblock %}
+  </div>
+</body>
+</html>
+```
+<br>
+**index.html**
+```
+{% extends 'base.html' %}
+{% block title %} Tickets {% endblock %}
+{% block content %}
+<table class="styled-table">
+ <thead>
+  <tr>
+   <th>Ticket</th>
+   <th>Summary</th>
+   <th>Status</th>
+   <th>Assignee</th>
+   <th>Created</th>
+   <th>Last Updated</th>
+  </tr>
+ </thead>
+ <tbody>
+  {% for ticket in tickets %}
+  <tr>
+   <td><a href="/ticket/{{ticket.id}}">{{ticket.id}}</td>
+   <td>{{ticket.title}}</td>
+   <td>{{ticket.status}}</td>
+   <td>{{ticket.assignee}}</td>
+   <td>{{ticket.created_at}}</td>
+   <td>{{ticket.updated_at}}</td>
+  </tr>
+  {% endfor %}
+ </tbody>
+</table>
+{% endblock %}
+```
+<br>
+**ticket_by_id.html**
+```
+{% extends 'base.html' %}
+{% block title %} Ticket #{{ticket.id}} {% endblock %}
+{% block content %}
+<div class="ticket">
+ <table class="styled-table">
+ <h2> Ticket #{{ticket.id}}</h2>
+ <tbody>
+  <tr>
+   <td>Title</td>
+   <td>{{ticket.title}}</td>
+  </tr>
+  <tr>
+   <td>Status</td>
+   <td>{{ticket.status}}</td>
+  </tr>
+  <tr>
+   <td>Assignee</td>
+   <td>{{ticket.assignee}}</td>
+  </tr>
+  <tr>
+   <td>Description</td>
+   <td>{{ticket.description}}</td>
+  </tr>
+  <tr>
+   <td>Created At</td>
+   <td>{{ticket.created_at}}</td>
+  </tr>
+  <tr>
+   <td>Updated At</td>
+   <td>{{ticket.updated_at}}</td>
+  </tr>
+ </tbody>
+ </table>
+</div>
+{% endblock %}
+```
+15. Run the server using ```python3 manage.py runserver```. This runs the application on localhost port 8000 only. To run the application on another interface, you can specify using the following syntax: ```python3 manage.py runserver [DJANGO_HOST_IP]:[HOST_PORT]```
+
+The server looks really bare bones at this point. The UI can be made nicer using a CSS file.
+
+16. Stop the running application using Ctrl-C
+
+17. Create the directory path testApp/static/css:
+```mkdir testApp/static``` and ```mkdir testApp/static/css```
+
+18. Create the file testApp/static/css/style.css, and add the code that can be found [here](https://github.com/gingerkirsch/ticketApp/blob/main/ticketApp/static/style.css), to the file.
+
+19. Start the appliction again using ```python3 manage.py runserver [DJANGO_HOST_IP]:[HOST_PORT]```.
+
+Now the ticketing system is user friendly and has a much better looking interface.
 
