@@ -1,5 +1,3 @@
-[<-- Back](https://github.com/Zacham17/CNCS-Capstone/wiki/Design-Project-2-Complete)<br>
-<br>
 This page includes potential capstone topics and brief explanations of the topics.
 
 Topic Idea List:
