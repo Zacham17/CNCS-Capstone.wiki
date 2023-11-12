@@ -13,8 +13,10 @@ Django is a web application framework that can be used to develop and host web a
 ```sudo apt install python3-pip python3-venv```
 
 4. Create Virtual Environment Location
-```mkdir ~/newproject
-cd ~/newproject```
+```
+mkdir ~/newproject
+cd ~/newproject
+```
 
 5. Create the virtual environment
 ```python3 -m venv my_env```
