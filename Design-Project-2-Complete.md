@@ -29,6 +29,7 @@ The following links lead to useful pages relating to this milestone. This sectio
 - [[Design Project 2 Complete Weekly Reflections]]
 - [[Design Project 2 Complete Meeting Debrief]]
 - [[Django Installation]]
+- [[Basic Ticketing System in Django]]
 - [[Elastic Stack Installation]]
 
 
