@@ -97,7 +97,8 @@ def ticket_by_id(request, ticket_id):
 13. Create a directory to store templates for the application to reference.
 ```mkdir ticketApp/templates```
 
-14. Create html files within the created ticketApp/templates directory. The template names and associated code are as follows:
+14. Create html files within the created ticketApp/templates directory. The template names and associated code are as follows:<br>
+
 **base.html**
 ```
 <!DOCTYPE html>
@@ -123,7 +124,9 @@ def ticket_by_id(request, ticket_id):
 </html>
 ```
 <br>
+
 **index.html**
+
 ```
 {% extends 'base.html' %}
 {% block title %} Tickets {% endblock %}
@@ -155,7 +158,9 @@ def ticket_by_id(request, ticket_id):
 {% endblock %}
 ```
 <br>
+
 **ticket_by_id.html**
+
 ```
 {% extends 'base.html' %}
 {% block title %} Ticket #{{ticket.id}} {% endblock %}
