@@ -28,6 +28,7 @@ The following links lead to useful pages relating to this milestone. This sectio
 - [Milestone Tasks](https://github.com/Zacham17/CNCS-Capstone/milestone/2)
 - [[Design Project 2 Complete Weekly Reflections]]
 - [[Design Project 2 Complete Meeting Debrief]]
+- [[Django Installation]]
 - [[Elastic Stack Installation]]
 
 
