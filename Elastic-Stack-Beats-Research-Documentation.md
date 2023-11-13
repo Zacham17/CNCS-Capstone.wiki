@@ -14,6 +14,8 @@ Auditbeat communicates directly with the Linux audit framework, collects the sam
 ### Will I use it and Why?
 Auditbeat will be used, as it can build a timeline for system outages, which could be useful in the ticketing system. If tickets come in regarding accessibility, auditbeat may be useful in identifying a solution to the tickets or a reason why they were submitted.
 
+***
+
 # Filebeat
 ### Resource Links
 - https://www.elastic.co/guide/en/beats/filebeat/8.11/filebeat-installation-configuration.html 
@@ -25,6 +27,8 @@ Filebeat focuses on log and file forwarding and centralization. Logs are aggrega
 ### Will I use it and Why?
 Filebeat will be used because system logs can provide useful information regarding system events. This information may prove useful in identifying causes for issues reported in tickets.
 
+
+***
 
 # Heartbeat
 ### Resource Links
@@ -40,6 +44,8 @@ Heartbeat is a daemon that checks the status of services and determines if they 
 Heartbeat will be used. Checking the status and availability of services is very useful in identifying the root of certain issues. This can prove quite useful in determining if issues reported in tickets are related to services going down or if the issue lies elsewhere.
 
 
+***
+
 # Metricbeat
 ### Resource Links
 - https://www.elastic.co/guide/en/beats/metricbeat/8.11/metricbeat-installation-configuration.html 
@@ -52,6 +58,8 @@ Metricbeat is used to gather metrics for systems. It also can determine the stat
 Metricbeat will be used. By measuring system metrics, metricbeat can determine the status of a system. If tickets are submitted regarding system outages or something relating to such an event, Metricbeat will show if any systems are down.
 
 
+***
+
 # Packetbeat
 ### Resource Links
 - https://www.elastic.co/guide/en/beats/packetbeat/8.11/packetbeat-installation-configuration.html 
@@ -62,6 +70,8 @@ Packetbeat is used to analyze network packets. Packetbeat provides data relating
 
 ### Will I use it and Why?
 Packetbeat may be used. Since it analyzes network packets, packetbeat could be used to identify any network outages or latency over the network. Such information could be useful in identifying causes for issues reported in submitted tickets.
+
+***
 
 # Winlogbeat
 ### Resource Links
