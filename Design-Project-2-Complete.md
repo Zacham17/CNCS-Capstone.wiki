@@ -32,6 +32,7 @@ The following links lead to useful pages relating to this milestone. This sectio
 - [[Basic Ticketing System in Django]]
 - [[Elastic Stack Beats Research Documentation]]
 - [[Elastic Stack Installation]]
+- [[Elastic Stack Quick Access Resource Links]]
 
 
 
