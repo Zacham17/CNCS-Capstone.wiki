@@ -57,7 +57,7 @@ Now that the initial install of an elastic stack component has been completed, i
 ***
 
 
-#Kibana Installation
+# Kibana Installation
 
 1. Check for updates:
 ```
