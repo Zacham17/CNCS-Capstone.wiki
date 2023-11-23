@@ -9,7 +9,7 @@ The following table explores resources that I will be referencing for the my Tic
 | | This resource compares and contrasts SIEM Systems and Ticketing systems. I will use the information to identify focus points on integration between the two. |
 | 4 | IBM. What is SIEM?, IBM https://www.ibm.com/topics/siem |
 | | This article explains SIEM and its purposes and uses. I will reference this source when implementing the SIEM system  |
-| 5 | Rachmawati, Eka, M. Kom, and M. Kom. "Web-Based Ticketing System Helpdesk Application Using CodeIgniter Framework (Case Study: PT Commonwealth Life)." International Journal of Computer Science and Mobile Computing 7.12 (2018): 29-41. https://tinyurl.com/bdh3dxyj |
+| 5 | Rachmawati, Eka, M. Kom, and M. Kom. "Web-Based Ticketing System Helpdesk Application Using CodeIgniter Framework (Case Study: PT Commonwealth Life)." International Journal of Computer Science and Mobile Computing 7.12 (2018): 29-41. https://scholar.google.com/scholar?as_q=Web-Based+Ticketing+System+Helpdesk+Application+Using+CodeIgniter+Framework+%28Case+Study%3A+PT+Commonwealth+Life%29 |
 | | This resource is a project entailing a web-based ticketing system. This will be referenced when building the web-based ticketing system for this project. |
 | 6 | DigitalOcean. "How To Install MariaDB on Ubuntu 22.04". https://www.digitalocean.com/community/tutorials/how-to-install-mariadb-on-ubuntu-22-04 |
 | | This resource installation steps for MariaDB. It will be used as a guidepoint for MariaDB installations |
