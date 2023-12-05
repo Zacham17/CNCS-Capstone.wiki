@@ -4,7 +4,7 @@ Welcome to the CNCS-Capstone wiki!
 
 This wiki will cover the capstone brainstorming, development, and execution processes for my CNCS Capstone Project. This repository will evolve over the course of the next year.
 
-
+# Capstone Design
 Here you can find quick access to different stages of my Capstone Development process
 
 ## Brainstorming
@@ -19,3 +19,7 @@ Here you can find quick access to different stages of my Capstone Development pr
 ## Milestones
 - [[Design Project 1 Complete]]
 - [[Design Project 2 Complete]]
+
+
+
+# Capstone Implementation
