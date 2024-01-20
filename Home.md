@@ -24,6 +24,8 @@ Here you can find quick access to different stages of my Capstone Development pr
 - [[Design Project 2 Complete]]
 
 
+***
+
 # Capstone Implementation
 - [[Dependency Table]]
 
