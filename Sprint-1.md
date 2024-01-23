@@ -1,8 +1,22 @@
 This page will be populated with information regarding the first sprint. The first sprint will focus on finalizing any project aspects determined in the design portion of the capstone project, and developing a more technical plan/strategy for implementing the project.
 
+## Deliverable Statement
+The purpose of Sprint 1 is to finalize the needs and end goal for the capstone project, as well as finish installation of the Elastic Stack into the testing environment. This sprint is primarily focused on finalizing planning and logistics for the project implementation.
+
+## Objectives
+The objectives for Sprint 1 of the project are as follows:
+* Capstone Implementation Week 2 Reflection
+* Capstone Implementation Week 3 Reflection
+* Finish Elastic Stack Component Installation in the testing environment
+* Finalize planning for the integration of SIEM and the Ticketing System.
+
+The steps taken to reach the objectives above can be seen in the tasks section.
+
+## Tasks
+Tasks for Sprint 1 can be found on the [Project Kanban Board](https://github.com/users/Zacham17/projects/2/views/1?sliceBy%5Bvalue%5D=Capstone+Implementation+Sprint+1).
 
 ## Progress
-This section will outline progress made in this sprint
+This section will contain weekly progress updates made in this sprint
 
 
 ## Files and Configuration
