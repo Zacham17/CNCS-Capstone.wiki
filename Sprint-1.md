@@ -25,4 +25,4 @@ This section will contain links to code and configuration used in this sprint
 This section will include outcomes for this sprint
 
 ## Reflection
-This section will include my reflection for this sprint
+This section will include my reflections during this sprint
