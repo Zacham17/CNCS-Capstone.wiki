@@ -1,7 +1,5 @@
-This page will be populated with information regarding the first sprint. The first sprint will focus on finalizing any project aspects determined in the design portion of the capstone project, and developing a more technical plan/strategy for implementing the project.
-
 # Deliverable Statement
-The purpose of Sprint 1 is to finalize the needs and end goal for the capstone project, as well as finish installation of the Elastic Stack into the testing environment. This sprint is primarily focused on finalizing planning and logistics for the project implementation.
+The first sprint will focus on finalizing any project aspects determined in the design portion of the capstone project, and developing a more technical plan/strategy for implementing the project. The purpose of Sprint 1 is to finalize the needs and end goal for the capstone project, as well as finish installation of the Elastic Stack into the testing environment. This sprint is primarily focused on finalizing planning and logistics for the project implementation.
 
 # Objectives
 The objectives for Sprint 1 of the project are as follows:
