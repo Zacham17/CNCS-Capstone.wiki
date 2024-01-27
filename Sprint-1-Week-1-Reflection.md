@@ -10,5 +10,5 @@ This week did not hold any challenges or issues, as all that took place was prim
 I feel that this week has helped me further my project management and planning skills. I've learned more about the importance of having a plan when working on projects.
 
 ## Thoughts and Ideas
-Moving forward, I aim to follow the plan set for the capstone project 
+Moving forward, I aim to follow the plan set for the capstone project, but will be reassessing the the timeline and plan as needed. For the remainder of this sprint, I will be focusing on finishing the setup of the testing environment, with a complete Elastic Stack installation that included the selected components for the project. This work will be done in a virtual machine, and documentation will be made. At that point I may look into virtualization for easier access to my work environment if I find that accessing my test environment from only my local device becomes troublesome.
 
