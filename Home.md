@@ -11,9 +11,11 @@ This wiki will cover the capstone brainstorming, development, and execution proc
 Here you can find quick access to different stages of my Capstone Development process
 
 ## Brainstorming
-- [[Topic Ideas]]
-- [[Topic Decomposition - Bug Tracking System]]
-- [[Topic Decomposition - Ticketing System with SIEM System Integration]]
+| Page Link | Page Description |
+| -------------- | ----------- |
+| [[Topic Ideas]] | Preliminary Ideas for potential capstone topics are describes on this page |
+| [[Topic Decomposition - Bug Tracking System]] | This page is a decomposition of the initial topic, bug tracking |
+| [[Topic Decomposition - Ticketing System with SIEM System Integration]] | This page is a decomposition of the final topic |
 
 ## Research
 - [Bug Tracking - College Research Resources](https://github.com/Zacham17/CNCS-Capstone/wiki/College-Research-Resources-%E2%80%90-Bug-Tracking)
