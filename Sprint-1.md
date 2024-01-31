@@ -14,9 +14,11 @@ The steps taken to reach the objectives above can be seen in the tasks section.
 Tasks for Sprint 1 can be found on the [Project Kanban Board](https://github.com/users/Zacham17/projects/2/views/1?sliceBy%5Bvalue%5D=Capstone+Implementation+Sprint+1). They can also be found on the [Issues Page](https://github.com/Zacham17/CNCS-Capstone/milestone/3).
 
 ## Progress
-This section will contain weekly progress updates made in this sprint
+This section will contain weekly progress updates made in this sprint.
 
-### Reflections
+### Sprint 1 Week 1
+Sprint 1 Week 1 consisted primarily of updating github content and ensuring that pages are functioning as intended.
+**Reflection:**
 [[Sprint 1 Week 1 Reflection]]
 
 
