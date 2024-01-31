@@ -16,6 +16,9 @@ Tasks for Sprint 1 can be found on the [Project Kanban Board](https://github.com
 ## Progress
 This section will contain weekly progress updates made in this sprint
 
+### Reflections
+[[Sprint 1 Week 1 Reflection]]
+
 
 ## Files and Configuration
 This section will contain links to code and configuration used in this sprint
@@ -23,6 +26,3 @@ This section will contain links to code and configuration used in this sprint
 
 ## Outcomes
 This section will include outcomes for this sprint
-
-## Reflection
-[[Sprint 1 Week 1 Reflection]]
