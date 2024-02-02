@@ -17,9 +17,18 @@ Tasks for Sprint 1 can be found on the [Project Kanban Board](https://github.com
 This section will contain weekly progress updates made in this sprint.
 
 ### Sprint 1 Week 1
-Sprint 1 Week 1 consisted primarily of updating github content and ensuring that pages are functioning as intended.
+Sprint 1 Week 1 consisted primarily of updating GitHub content and ensuring that pages are functioning as intended. This involved examining all GitHub pages and their contents. The written reflection for this week can be found below.\
 **Reflection:**
 [[Sprint 1 Week 1 Reflection]]
+
+### Sprint 1 Week 2
+Sprint 1 Week 2 consisted on continuing the configuration of my test environment. This included the installation of beats components and APM for Elastic Stack, however I ran into installation and configuration issues when attempting to install the beats components. I found that this was likely an early configuration issue with certificates and found that it would be more efficient to restart the setup of the Elastic Stack as a whole, but setting up with SSL the next time. I also met with my capstone advisor this week and we talked about the progress of the project and my goals and future plans. The update meeting notes can be found below.
+
+**Update Meeting Notes**
+
+The written reflection for this week can be found below
+**Reflection:**
+[[Sprint 1 Week 2 Reflection]]
 
 
 ## Files and Configuration
