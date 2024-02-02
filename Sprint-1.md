@@ -27,7 +27,9 @@ Sprint 1 Week 2 consisted on continuing the configuration of my test environment
 
 **Update Meeting Notes**
 
+
 The written reflection for this week can be found below
+
 **Reflection:**
 [[Sprint 1 Week 2 Reflection]]
 
