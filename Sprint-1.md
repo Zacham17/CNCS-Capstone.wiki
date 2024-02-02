@@ -17,7 +17,8 @@ Tasks for Sprint 1 can be found on the [Project Kanban Board](https://github.com
 This section will contain weekly progress updates made in this sprint.
 
 ### Sprint 1 Week 1
-Sprint 1 Week 1 consisted primarily of updating GitHub content and ensuring that pages are functioning as intended. This involved examining all GitHub pages and their contents. The written reflection for this week can be found below.\
+Sprint 1 Week 1 consisted primarily of updating GitHub content and ensuring that pages are functioning as intended. This involved examining all GitHub pages and their contents. The written reflection for this week can be found below.
+
 **Reflection:**
 [[Sprint 1 Week 1 Reflection]]
 
