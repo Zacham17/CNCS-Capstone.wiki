@@ -3,6 +3,7 @@ The first sprint will focus on finalizing any project aspects determined in the 
 
 # Objectives
 The objectives for Sprint 1 of the project are as follows:
+* Capstone Implementation Week 1 Reflection
 * Capstone Implementation Week 2 Reflection
 * Capstone Implementation Week 3 Reflection
 * Finish Elastic Stack Component Installation in the testing environment
@@ -46,5 +47,11 @@ The written reflection for this week can be found below.
 [[Sprint 1 Week 3 Reflection]]
 
 
-## Outcomes
-This section will include outcomes for this sprint
+## Outcomes:
+The outcomes of this sprint are outlined below:
+* Sprint 1, Week 1,2, and 3 reflections/progress updates completed
+* Met with Capstone advisor to discuss project progress and future plans. This conversation inspired ideas surrounding keyword recognition for ticketing and SIEM integration.
+* Elastic Stack system rebuilt using self signed certificates. Metricbeat, Auditbeat, Filebeat, and Heartbeat were successfully installed and functioning properly.
+* Identified unmet tasks and what still needs to be worked on for the beginning of next sprint. This includes installing APM on the elastic stack system, planning out ticketing and SIEM integration, and increasing security for the beats services for the elastic stack.
+
+
