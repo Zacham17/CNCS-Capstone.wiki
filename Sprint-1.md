@@ -46,6 +46,7 @@ The written reflection for this week can be found below.
 **Reflection:**
 [[Sprint 1 Week 3 Reflection]]
 
+***
 
 ## Outcomes:
 The outcomes of this sprint are outlined below:
