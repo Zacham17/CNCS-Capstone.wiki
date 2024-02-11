@@ -35,6 +35,8 @@ The written reflection for this week can be found below
 **Reflection:**
 [[Sprint 1 Week 2 Reflection]]
 
+***
+
 ### Sprint 1 Week 3
 Sprint 1 Week 3 consisted of rebuilding the elastic stack portion of my test environment. This included the reinstallation of Elasticsearch, Kibana, and Logstash, and the installation of Metricbeat, Auditbeat, Filebeat, and Heartbeat. For the rebuilding of the elastic stack system and its components, I used self signed certificates as to avoid certificate issues. With no more certificate errors, I was successful in the building of my test environment.
 
