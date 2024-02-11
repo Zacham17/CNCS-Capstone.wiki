@@ -70,4 +70,8 @@ The outcomes of this sprint are outlined below:
 * Elastic Stack system rebuilt using self signed certificates. Metricbeat, Auditbeat, Filebeat, and Heartbeat were successfully installed and functioning properly.
 * Identified unmet tasks and what still needs to be worked on for the beginning of next sprint. This includes installing APM on the elastic stack system, planning out ticketing and SIEM integration, and increasing security for the beats services for the elastic stack.
 
+## References:
+- [Elastic Stack Documentation](https://www.elastic.co/guide/index.html?utm_campaign=Google-B-Amer-US&utm_content=Brand-Core-Documentation-EXT&utm_source=google&utm_medium=cpc&device=c&utm_term=elasticsearch%20docs&gad_source=1&gclid=CjwKCAiA_aGuBhACEiwAly57MUIG0wXyoxlAKs_W5VFrfexLbbi3FwJ9Vl4poyay7z_6rEeK9_lQbBoCVC0QAvD_BwE)
+- [Evermight Tech Beats Video Tutorials](https://www.youtube.com/playlist?list=PLPatHYWw1RVvx7Zk6QXTOxv-BQXFTksMB)
+
 
