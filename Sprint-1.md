@@ -14,6 +14,21 @@ The steps taken to reach the objectives above can be seen in the tasks section.
 # Tasks
 Tasks for Sprint 1 can be found on the [Project Kanban Board](https://github.com/users/Zacham17/projects/2/views/1?sliceBy%5Bvalue%5D=Capstone+Implementation+Sprint+1). They can also be found on the [Issues Page](https://github.com/Zacham17/CNCS-Capstone/milestone/3).
 
+Tasks that were completed in this sprint are:
+- [Kickoff Meeting(S1)](https://github.com/Zacham17/CNCS-Capstone/issues/25)
+- [Week 1 Progress Report(S1)](https://github.com/Zacham17/CNCS-Capstone/issues/26)
+- [Week 2 Progress Report(S1)](https://github.com/Zacham17/CNCS-Capstone/issues/27)
+- [Update Meeting(S1)](https://github.com/Zacham17/CNCS-Capstone/issues/57)
+- [Reinstall Elasticsearch](https://github.com/Zacham17/CNCS-Capstone/issues/58)
+- [Reinstall Kibana](https://github.com/Zacham17/CNCS-Capstone/issues/59)
+- [Reinstall Logstash](https://github.com/Zacham17/CNCS-Capstone/issues/60)
+- [Install Metricbeat in the Test Environment](https://github.com/Zacham17/CNCS-Capstone/issues/54)
+- [Install Auditbeat in Test Environment](https://github.com/Zacham17/CNCS-Capstone/issues/51)
+- [Install Filebeat in the Test Environment](https://github.com/Zacham17/CNCS-Capstone/issues/52)
+- [Install Heartbeat in the Testing Environment](https://github.com/Zacham17/CNCS-Capstone/issues/53)
+- [Progress Demonstration(S1)](https://github.com/Zacham17/CNCS-Capstone/issues/29)
+- [Week 3 Progress Report(S1)](https://github.com/Zacham17/CNCS-Capstone/issues/28)
+
 ## Progress
 This section will contain weekly progress updates made in this sprint.
 
