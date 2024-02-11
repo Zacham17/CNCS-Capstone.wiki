@@ -31,6 +31,7 @@ Here you can find quick access to different stages of my Capstone Development pr
 - [[Dependency Table]]
 
 ## Sprints
+The pages linked below outline progress made and weekly reflections for each sprint.
 - [[Sprint 1]]
 - [[Sprint 2]]
 - [[Sprint 3]]
