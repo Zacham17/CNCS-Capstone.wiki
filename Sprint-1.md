@@ -25,7 +25,7 @@ Sprint 1 Week 1 consisted primarily of updating GitHub content and ensuring that
 ***
 
 ### Sprint 1 Week 2
-Sprint 1 Week 2 consisted on continuing the configuration of my test environment. This included the installation of beats components and APM for Elastic Stack, however I ran into installation and configuration issues when attempting to install the beats components. I found that this was likely an early configuration issue with certificates and found that it would be more efficient to restart the setup of the Elastic Stack as a whole, but setting up with SSL the next time. I also met with my capstone advisor this week and we talked about the progress of the project and my goals and future plans. The update meeting notes can be found below.
+Sprint 1 Week 2 consisted of continuing the configuration of my test environment. This included the installation of beats components and APM for Elastic Stack, however I ran into installation and configuration issues when attempting to install the beats components. I found that this was likely an early configuration issue with certificates and found that it would be more efficient to restart the setup of the Elastic Stack as a whole, but setting up with SSL the next time. I also met with my capstone advisor this week and we talked about the progress of the project and my goals and future plans. The update meeting notes can be found below.
 
 **Update Meeting Notes**
 [[Sprint 1 Update Meeting Notes]]
@@ -35,9 +35,13 @@ The written reflection for this week can be found below
 **Reflection:**
 [[Sprint 1 Week 2 Reflection]]
 
+### Sprint 1 Week 3
+Sprint 1 Week 3 consisted of rebuilding the elastic stack portion of my test environment. This included the reinstallation of Elasticsearch, Kibana, and Logstash, and the installation of Metricbeat, Auditbeat, Filebeat, and Heartbeat. For the rebuilding of the elastic stack system and its components, I used self signed certificates as to avoid certificate issues. With no more certificate errors, I was successful in the building of my test environment.
 
-## Files and Configuration
-This section will contain links to code and configuration used in this sprint
+The written reflection for this week can be found below.
+
+**Reflection:**
+[[Sprint 1 Week 3 Reflection]]
 
 
 ## Outcomes
