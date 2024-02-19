@@ -25,7 +25,7 @@ This section will contain weekly progress updates made in this sprint.
 Sprint 2 Week 1 consisted primarily of updating GitHub content, ensuring that pages are functioning as intended, and planning out the rest of Sprint 2. This involved examining all GitHub pages and their contents, as well as adding tasks to the project board for the sprint. Additionally the kickoff meeting for Sprint 2 took place. The written reflection for this week can be found below.
 
 **Reflection:**
-[[Sprint 1 Week 1 Reflection]]
+[[Sprint 2 Week 1 Reflection]]
 
 ***
 
