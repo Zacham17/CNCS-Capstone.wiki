@@ -5,7 +5,7 @@ Official Elastic Documentation found [here](https://www.elastic.co/guide/en/elas
 
 The following steps were taken to install Elasticsearch in Linux:
 
-**1. Update the system: **
+**1. Update the system:**
 ```
 sudo apt get update
 ```
@@ -197,7 +197,7 @@ sudo apt-get update && sudo apt-get install kibana
 ```
 <br>  
 
-**2. Change directory: **
+**2. Change directory:**
 ```
 cd /etc/kibana
 ```
