@@ -29,7 +29,14 @@ Here you can find quick access to different stages of my Capstone Development pr
 
 ***
 
+<br>  
+<br>  
+
 # $${\color{aqua}Capstone \space \color{aqua}Implementation}$$
+Here you can find quick access to different stages of my Capstone Development process.
+<br>  
+
+Linked below is a dependency table, consisting of what the project will require in order to be successful.
 - [[Dependency Table]]
 
 ## Sprints
