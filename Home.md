@@ -1,4 +1,6 @@
-# CNCS Capstone Wiki
+<h1 align="center">
+CNCS Capstone Wiki
+</h1>
 
 Welcome to the CNCS-Capstone wiki!
 
@@ -7,7 +9,7 @@ This wiki will cover the capstone brainstorming, development, and execution proc
 * [Capstone Design](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-design)
 * [Capstone Implementation](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-implementation)
 
-# <span style="color:red">Capstone Design</span>
+# $${\color{aqua}Capstone \space \color{aqua}Design}$$
 Here you can find quick access to different stages of my Capstone Development process
 
 ## Brainstorming
@@ -27,7 +29,7 @@ Here you can find quick access to different stages of my Capstone Development pr
 
 ***
 
-# Capstone Implementation
+# $${\color{aqua}Capstone \space \color{aqua}Implementation}$$
 - [[Dependency Table]]
 
 ## Sprints
