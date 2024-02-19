@@ -8,6 +8,7 @@ This wiki will cover the capstone brainstorming, development, and execution proc
 
 * [Capstone Design](https://github.com/Zacham17/CNCS-Capstone/wiki#coloraquacapstone-space-coloraquadesign)
 * [Capstone Implementation](https://github.com/Zacham17/CNCS-Capstone/wiki#coloraquacapstone-space-coloraquaimplementation)
+<br>  
 
 # $${\color{aqua}Capstone \space \color{aqua}Design}$$
 Here you can find quick access to different stages of my Capstone Development process
