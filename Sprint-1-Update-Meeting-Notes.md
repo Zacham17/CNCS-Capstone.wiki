@@ -1,4 +1,4 @@
-[<-- Back to Sprint 1 Main Page](https://github.com/Zacham17/CNCS-Capstone/wiki/Sprint-1)
+[<-- Back to Sprint 1 Main Page](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-1)
 
 ## Meeting Date and Time
 2/1/2024
