@@ -4,9 +4,9 @@ The first sprint will focus on finalizing any project aspects determined in the 
 
 # Objectives
 The objectives for Sprint 1 of the project are as follows:
-* Capstone Implementation Week 1 Reflection
 * Capstone Implementation Week 2 Reflection
 * Capstone Implementation Week 3 Reflection
+* Capstone Implementation Week 4 Reflection
 * Finish Elastic Stack Component Installation in the testing environment
 * Finalize planning for the integration of SIEM and the Ticketing System.
 
