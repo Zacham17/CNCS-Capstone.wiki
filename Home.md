@@ -7,7 +7,7 @@ This wiki will cover the capstone brainstorming, development, and execution proc
 * [Capstone Design](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-design)
 * [Capstone Implementation](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-implementation)
 
-# Capstone Design
+# <span style="color:red">Capstone Design</span>
 Here you can find quick access to different stages of my Capstone Development process
 
 ## Brainstorming
