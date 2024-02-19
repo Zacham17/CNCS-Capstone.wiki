@@ -1,6 +1,6 @@
 [<-- Back to Wiki Main Page](https://github.com/Zacham17/CNCS-Capstone/wiki)
 # Deliverable Statement
-The first sprint will focus on finalizing any project aspects determined in the design portion of the capstone project, and developing a more technical plan/strategy for implementing the project. The purpose of Sprint 1 is to finalize the needs and end goal for the capstone project, as well as finish installation of the Elastic Stack into the testing environment. This sprint is primarily focused on finalizing planning and logistics for the project implementation.
+The second sprint will focus on updating the GitHub wiki for the capstone project, finishing elastic stack installation, and researching potential methods/skills needed for SIEM integration into the ticketing system. The purpose of Sprint 2 is to work towards the end goal for the capstone project, by finishing Elastic Stack implementation and researching SIEM integration. This sprint is primarily focused on planning SIEM integration and more logistics for the project implementation.
 
 # Objectives
 The objectives for Sprint 2 of the project are as follows:
