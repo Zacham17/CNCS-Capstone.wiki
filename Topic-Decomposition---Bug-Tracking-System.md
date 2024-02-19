@@ -1,5 +1,5 @@
 [<-- Back to Wiki Main Page](https://github.com/Zacham17/CNCS-Capstone/wiki)\
-\
+
 ## NOTE:
 This topic was enhanced to include a ticketing system. Please see the Topic Decomposition for [Ticketing System with SIEM System Integration](https://github.com/Zacham17/CNCS-Capstone/wiki/Topic-Decomposition---Ticketing-System-with-SIEM-System-Integration).
 
