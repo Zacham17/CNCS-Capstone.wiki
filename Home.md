@@ -42,7 +42,7 @@ Linked below is a dependency table, consisting of what the project will require 
 
 ## Sprints
 The pages linked below outline progress made and weekly reflections for each sprint.
-- [[Sprint 1]]
-- [[Sprint 2]]
-- [[Sprint 3]]
-- [[Sprint 4]]
+- [Sprint 1](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-1)
+- [Sprint 2](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-2)
+- [Sprint 3](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-3)
+- [Sprint 4](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-4)
