@@ -4,9 +4,9 @@ The second sprint will focus on updating the GitHub wiki for the capstone projec
 
 # Objectives
 The objectives for Sprint 2 of the project are as follows:
-* Capstone Implementation Week 4 Reflection
 * Capstone Implementation Week 5 Reflection
 * Capstone Implementation Week 6 Reflection
+* Capstone Implementation Week 7 Reflection
 * Complete Elastic Stack Installation by Installing Elastic APM on the Elastic system
 * Research and Plan the integration of Elastic Stack into the developed ticketing system, and provide research documentation.
 
