@@ -1,4 +1,6 @@
-This page will be populated with information regarding the first sprint. The fourth sprint will focus on testing the current progress made and making any final modifications to refine the project. Additionally, this sprint will focus on preparing materials to present for the capstone showcase.
+[<-- Back to Wiki Main Page](https://github.com/Zacham17/CNCS-Capstone/wiki)\
+\
+This page will be populated with information regarding the fourth sprint. The fourth sprint will focus on testing the current progress made and making any final modifications to refine the project. Additionally, this sprint will focus on preparing materials to present for the capstone showcase.
 
 
 ## Progress
