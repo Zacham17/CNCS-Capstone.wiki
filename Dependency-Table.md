@@ -1,3 +1,5 @@
+[<-- Back to Wiki Main Page](https://github.com/Zacham17/CNCS-Capstone/wiki)\
+\
 The following table outlines the dependencies present in this project.
 
 | **Dependency Title** | **Dependency Type** | **Description** | **Impact** | **Cost** |
