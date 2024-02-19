@@ -1,4 +1,5 @@
-[<-- Back to Wiki Main Page](https://github.com/Zacham17/CNCS-Capstone/wiki)
+[<-- Back to Wiki Main Page](https://github.com/Zacham17/CNCS-Capstone/wiki)\
+\
 This page includes potential capstone topics and brief explanations of the topics.
 
 Topic Idea List:
