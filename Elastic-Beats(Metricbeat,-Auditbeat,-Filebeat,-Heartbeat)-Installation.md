@@ -27,7 +27,7 @@ nano metricbeat.yml
 ```
 - Set “reload.enabled” to true
 - Change “setup.dashboards.enabled:” to true
-- Uncomment the host variable under the Kibana host section. Set the address to the system with Kibana on it.(https://192.168.229.137
+- Uncomment the host variable under the Kibana host section. Set the address to the system with Kibana on it.
 - Make sure the host variable under the Elasticsearch Output section is set to the address of the system with Elasticsearch on it. Uncomment “protocol: https”
 - In the Elasticsearch Output section, set the username and password variables to the administrator username and password for elasticsearch for now.
 - Under the username and password variables, add “ssl.certificate_authorities: ["/etc/elasticsearch/certs/ca/ca.crt"]”
