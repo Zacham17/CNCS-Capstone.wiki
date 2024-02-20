@@ -23,7 +23,7 @@ cd /etc/metricbeat
 
 4. Edit configuration:
 ```
-metricbeat.yml
+nano metricbeat.yml
 ```
 - Set “reload.enabled” to true
 - Change “setup.dashboards.enabled:” to true
@@ -42,30 +42,40 @@ cd /usr/share/metricbeat/bin/
 
 6. Test the configuration
 ```
-sudo ./metricbeat test config -c /etc/metricbeat/metricbeat.yml --path.data /var/lib/metricbeat
+./metricbeat test config -c /etc/metricbeat/metricbeat.yml --path.data /var/lib/metricbeat
 ``` 
 The result should say “Config OK”
 <br>  
 
 
-Run to test the connection:
-sudo ./metricbeat test output -c /etc/metricbeat/metricbeat.yml --path.data /var/lib/metricbeat
-There should be no errors
+7. Test the connection connection:
+```
+./metricbeat test output -c /etc/metricbeat/metricbeat.yml --path.data /var/lib/metricbeat
+```
+There should be no errors when the command is run.
+<br>  
 
-Runt to setup dashboards:
-sudo ./metricbeat setup -c /etc/metricbeat/metricbeat.yml --path.data /var/lib/metricbeat -E "setup.dashboards.directory=/usr/share/metricbeat/kibana" 
+8. Setup the dashboards:
+```
+./metricbeat setup -c /etc/metricbeat/metricbeat.yml --path.data /var/lib/metricbeat -E "setup.dashboards.directory=/usr/share/metricbeat/kibana" 
+```
+<br>  
 
-Run systemctl enable metricbeat and systemctl start metricbeat
+9. Enable and start metricbeat
+```
+systemctl enable metricbeat
+```
+```
+systemctl start metricbeat
+```
 
 
 ***
 <br>  
 
 
-Auditbeat:
-Official Elastic Documentation can be found [here](https://www.elastic.co/guide/en/beats/auditbeat/current/setup-repositories.html)
-
-For work with Metricbeat:
+# Auditbeat:
+Official Elastic Documentation can be found [here](https://www.elastic.co/guide/en/beats/auditbeat/current/setup-repositories.html). Official documentation 
 https://www.elastic.co/guide/en/beats/auditbeat/current/monitoring-metricbeat-collection.html#:~:text=Install%20Metricbeat%20on%20the%20same,beat%2Dxpack%20module%20in%20Metricbeat. 
 
 Installation:
