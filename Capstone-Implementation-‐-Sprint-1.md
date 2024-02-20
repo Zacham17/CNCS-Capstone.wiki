@@ -67,6 +67,7 @@ The written reflection for this week can be found below.
 ## Documentation
 The following Documentation was written in this sprint:
 - [[Elastic Stack Installation(ElasticSearch, Kibana, and Logstash)]]
+- [[Elastic Beats(Metricbeat, Auditbeat, Filebeat, Heartbeat) Installation]]
 
 ***
 
