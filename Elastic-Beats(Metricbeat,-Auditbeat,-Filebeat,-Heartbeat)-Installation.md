@@ -75,44 +75,74 @@ systemctl start metricbeat
 
 
 # Auditbeat:
-Official Elastic Documentation can be found [here](https://www.elastic.co/guide/en/beats/auditbeat/current/setup-repositories.html). Official documentation 
-https://www.elastic.co/guide/en/beats/auditbeat/current/monitoring-metricbeat-collection.html#:~:text=Install%20Metricbeat%20on%20the%20same,beat%2Dxpack%20module%20in%20Metricbeat. 
+Official Elastic Documentation can be found [here](https://www.elastic.co/guide/en/beats/auditbeat/current/setup-repositories.html). Official documentation for metricbeat integration is [here](https://www.elastic.co/guide/en/beats/auditbeat/current/monitoring-metricbeat-collection.html#:~:text=Install%20Metricbeat%20on%20the%20same,beat%2Dxpack%20module%20in%20Metricbeat)
 
-Installation:
+The following steps outline the installation and configuration of Metricbeat on a system that already has elasticsearch and kibana installed.
 
+1. Update packages:
+```
+sudo apt-get update
+```
+<br>  
 
-Sudo apt-get update
+2. Install Auditbeat:
+```
+sudo apt-get install -y auditbeat
+```
+<br>  
 
-Sudo apt-get install -y auditbeat
+3. Change directory:
+```
+cd /etc/auditbeat
+```
+<br>  
 
-In /etc/auditbeat/auditbeat.yml:
-Change “setup.dashboards.enabled:” to true
-Change “state.period:” to 5m
-Uncomment the host variable under the Kibana host section. Set the address to the system with Kibana on it.
-Make sure the host variable under the Elasticsearch Output section is set to the address of the system with Elasticsearch on it. Uncomment “protocol: https”.
-In the Elasticsearch Output section, set the username and password variables to the administrator username and password for elasticsearch for now.
-Under the username and password variables, add “ssl.certificate_authorities: ["/etc/elasticsearch/certs/ca/ca.crt"]”
-Under the kibana section, add “ssl.certificate_authorities: ["/etc/kibana/certs/ca.crt"]”
+4. Edit the configuration:
+```
+nano auditbeat.yml
+```
+- Change “setup.dashboards.enabled:” to true
+- Change “state.period:” to 5m
+- Uncomment the host variable under the Kibana host section. Set the address to the system with Kibana on it.
+- Make sure the host variable under the Elasticsearch Output section is set to the address of the system with Elasticsearch on it. Uncomment “protocol: https”.
+- In the Elasticsearch Output section, set the username and password variables to the administrator username and password for elasticsearch for now.
+- Under the username and password variables, add “ssl.certificate_authorities: ["/etc/elasticsearch/certs/ca/ca.crt"]”
+- Under the kibana section, add “ssl.certificate_authorities: ["/etc/kibana/certs/ca.crt"]”
 
-Navigate to /usr/share/auditbeat/bin
+5. Change Directory: 
+```
+/usr/share/auditbeat/bin
+```
+<br>  
 
-Run the command to test the config:
-
+6. Test the configuration:
+```
 ./auditbeat test config -c /etc/auditbeat/auditbeat.yml  --path.data /var/lib/auditbeat
- The result should say “Config OK”
+``` 
+The result should say “Config OK”
+<br>  
 
-
-
-
-
-Runt to test the connection:
+7. Test the connection:
+```
 ./auditbeat test output -c /etc/auditbeat/auditbeat.yml  --path.data /var/lib/auditbeat
+```
 There should be no errors
+<br>  
 
-Runt to setup dashboards:
+8. Setup dashboards:
+```
 ./auditbeat setup -c /etc/auditbeat/auditbeat.yml --path.data /var/lib/auditbeat -E "setup.dashboards.directory=/usr/share/auditbeat/kibana"
+```
+<br>  
 
-Run systemctl enable metricbeat and systemctl start metricbeat
+9. Enable and start auditbeat 
+```
+systemctl enable metricbeat
+```
+```
+systemctl start metricbeat
+```
+<br>  
 
 
 ***
@@ -120,103 +150,168 @@ Run systemctl enable metricbeat and systemctl start metricbeat
 
 
 
-Filebeat:
+# Filebeat:
 Official Elastic Documentation can be found [here](https://www.elastic.co/guide/en/beats/filebeat/current/setup-repositories.html)
 
-Installation:
 
+1. Update packages:
+```
+sudo apt-get update
+```
+<br>  
 
+2. Install filebeat
+```
+sudo apt-get install -y filebeat
+```
+<br>  
 
-Sudo apt-get update
+3. Change Directory:
+```
+cd /etc/filebeat
+```
+<br>  
 
-Sudo apt-get install -y filebeat
+4. Edit configuration:
+``` 
+nano filebeat.yml:
+```
+- Under filebeat inputs section, set “enabled:” to true
+- Under filebeat modules section, set “reload.enabled:” to true and uncomment “reload.period:”
+- Change “setup.dashboards.enabled:” to true
+- Uncomment the host variable under the Kibana host section. Set the address to the system with Kibana on it.
+- Make sure the host variable under the Elasticsearch Output section is set to the address of the system with Elasticsearch on it. Uncomment “protocol: https”.
+- In the Elasticsearch Output section, set the username and password variables to the administrator username and password for elasticsearch for now.
+- Under the username and password variables, add “ssl.certificate_authorities: ["/etc/elasticsearch/certs/ca/ca.crt"]”
+- Under the kibana section, add “ssl.certificate_authorities: ["/etc/kibana/certs/ca.crt"]”
+<br>  
 
-In /etc/filebeat/filebeat.yml:
-Under filebeat inputs section, set “enabled:” to true
-Under filebeat modules section, set “reload.enabled:” to true and uncomment “reload.period:”
-Change “setup.dashboards.enabled:” to true
-Uncomment the host variable under the Kibana host section. Set the address to the system with Kibana on it.
-Make sure the host variable under the Elasticsearch Output section is set to the address of the system with Elasticsearch on it. Uncomment “protocol: https”.
-In the Elasticsearch Output section, set the username and password variables to the administrator username and password for elasticsearch for now.
-Under the username and password variables, add “ssl.certificate_authorities: ["/etc/elasticsearch/certs/ca/ca.crt"]”
-Under the kibana section, add “ssl.certificate_authorities: ["/etc/kibana/certs/ca.crt"]”
+5. Change directory:
+```
+cd /usr/share/filebeat/bin
+```
+<br>  
 
-Navigate to /usr/share/filebeat/bin
-
-Run the command to test the config:
-
+6. Test the configuration:
+```
 ./filebeat test config -c /etc/filebeat/filebeat.yml  --path.data /var/lib/filebeat
- The result should say “Config OK”
+``` 
+The result should say “Config OK”
+<br>  
 
-
-
-
-
-Runt to test the connection:
+7. Test the connection:
+```
 ./filebeat test output -c /etc/filebeat/filebeat.yml  --path.data /var/lib/filebeat
+```
 There should be no errors
+<br>  
 
-Runt to setup dashboards:
+8. Setup dashboards:
+```
 ./filebeat setup -c /etc/filebeat/filebeat.yml  --path.data /var/lib/filebeat -E "setup.dashboards.directory=/usr/share/filebeat/kibana"
+```
+<br>  
 
-Run systemctl enable filebeat and systemctl start filebeat
+9. Enable and start filebeat:
+```
+ systemctl enable filebeat
+```
+```
+systemctl start filebeat
+```
+<br>  
 
-Allow for System Logs to be read:
+## Allow for System Logs to be read:
 
+1. Edit configuration
+```
 nano /etc/filebeat/modules.d/system.yml.disabled 
+```
+- Under #Syslog, change “enabled:” to  true
+- Under Authorization logs, change “enabled:” to  true
+Save and close the file.
+<br>  
 
-Under #Syslog, change “enabled:” to  true
-Under Authorization logs, change “enabled:” to  true
+2. Rename the system.yml.disabled file to remove the “.disabled” extension(system.yml)
 
-Rename the file to remove the “.disabled” extension
 
 
 ***
 <br>  
 
 
-
-Heartbeat:
+# Heartbeat:
 Official Elastic Documentation can be found [here](https://www.elastic.co/guide/en/beats/heartbeat/current/setup-repositories.html)
 
-Installation:
 
-Sudo apt-get update
+1. Update packages:
+```
+sudo apt-get update
+```
+<br>  
 
-Sudo apt-get install -y heartbeat-elastic
+2. Install heatbeat
+```
+sudo apt-get install -y heartbeat-elastic
+```
+<br>  
 
+3. Change directory:
+```
+cd /etc/heartbear
+```
+<br>  
 
-In /etc/heartbeat/heartbeat.yml:
-Under heartbeat.config.monitors section, set “reload.enabled:” to true and uncomment “reload.period:”
-Example monitor config for basic http server shown below:
+4. Edit configuration:
+```
+nano heartbeat.yml
+```
+- Under heartbeat.config.monitors section, set “reload.enabled:” to true and uncomment “reload.period:”
+- Example monitor config for basic http server shown below:  
+![image](https://github.com/Zacham17/CNCS-Capstone/assets/70924115/4d218cdd-3b93-4fb6-8ccd-fd8970ea9e0b)
+<br>  
 
+- Example Elastic Rest monitor shown below:  
+![image](https://github.com/Zacham17/CNCS-Capstone/assets/70924115/47f3abeb-cb1f-428c-874f-dcef1fa281d7)
+<br>  
 
-Example Elastic Rest monitor shown below 
+- Change “setup.dashboards.enabled:” to true
+- Uncomment the host variable under the Kibana host section. Set the address to the system with Kibana on it.
+- Make sure the host variable under the Elasticsearch Output section is set to the address of the system with Elasticsearch on it. Uncomment “protocol: https”.
+- In the Elasticsearch Output section, set the username and password variables to the administrator username and password for elasticsearch for now.
+- Under the username and password variables, add “ssl.certificate_authorities: ["/etc/elasticsearch/certs/ca/ca.crt"]”
+- Under the kibana section, add “ssl.certificate_authorities: ["/etc/kibana/certs/ca.crt"]”
 
+5. Change Directory:
+```
+/usr/share/filebeat/bin
+```
+<br>  
 
-Change “setup.dashboards.enabled:” to true
-Uncomment the host variable under the Kibana host section. Set the address to the system with Kibana on it.
-Make sure the host variable under the Elasticsearch Output section is set to the address of the system with Elasticsearch on it. Uncomment “protocol: https”.
-In the Elasticsearch Output section, set the username and password variables to the administrator username and password for elasticsearch for now.
-Under the username and password variables, add “ssl.certificate_authorities: ["/etc/elasticsearch/certs/ca/ca.crt"]”
-Under the kibana section, add “ssl.certificate_authorities: ["/etc/kibana/certs/ca.crt"]”
-
-Navigate to /usr/share/filebeat/bin
-
-Run the command to test the config:
-
+6. Test the config:
+```
 ./heartbeat test config -c /etc/heartbeat/heartbeat.yml  --path.data /var/lib/heartbeat
+```
  The result should say “Config OK”
+<br>  
 
-
-
-
-
-Runt to test the connection:
+7. Test the connection:
+```
 ./heartbeat test output -c /etc/heartbeat/heartbeat.yml  --path.data /var/lib/heartbeat
-There should be no errors
+```
+There should be no errors.
+<br>  
 
-Runt to setup dashboards:
+8. Setup heartbeat monitors:
+```
 ./heartbeat setup -c /etc/heartbeat/heartbeat.yml  --path.data /var/lib/heartbeat
+```
+<br>  
 
-Run systemctl enable heartbeat-elastic and systemctl start heartbeat-elastic
+9. Enable and start heartbeat:
+```
+systemctl enable heartbeat-elastic
+```
+```
+systemctl start heartbeat-elastic
+```
