@@ -32,8 +32,12 @@ Sprint 2 Week 1 consisted primarily of updating GitHub content, ensuring that pa
 ***
 
 ### Sprint 2 Week 2
-Sprint 2 Week 2 consisted primarily of research surrounding Elastic APM installation methods and the usage of keyword searching to parse through log files. This involved finding online sources outlining the specified topics and retaining those sources for future use. Additionally the update meeting for Sprint 2 is taking place immediately after this week ends. The written reflection for this week can be found below.
+Sprint 2 Week 2 consisted primarily of research surrounding Elastic APM installation methods and the usage of keyword searching to parse through log files. This involved finding online sources outlining the specified topics and retaining those sources for future use. Additionally the update meeting for Sprint 2 is taking place immediately after this week ends. The update meeting for this sprint is linked below.
 
+**Update Meeting Notes**
+[[Sprint 1 Update Meeting Notes]]
+
+The written reflection for this week can be found below.
 **Reflection:**
 [[Sprint 2 Week 2 Reflection]]
 
