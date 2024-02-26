@@ -366,7 +366,7 @@ systemctl stayus kibana
 ***
 
 # Logstash Installation:
-Official Elastic Logstash Documentation found [here]https://www.elastic.co/guide/en/logstash/current/installing-logstash.html
+Official Elastic Logstash Documentation found [here](https://www.elastic.co/guide/en/logstash/current/installing-logstash.html)
 
 The following steps were taken to install Logstash in Linux:
 
