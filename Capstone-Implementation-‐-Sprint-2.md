@@ -43,6 +43,14 @@ The written reflection for this week can be found below.
 
 ***
 
+### Sprint 2 Week 1
+Sprint 2 Week 3 consisted primarily of updating GitHub content and researching keyword recognition methods for later implementation in the project. The written reflection for this week can be found below.
+
+**Reflection:**
+[[Sprint 2 Week 3 Reflection]]
+
+***
+
 ## Outcomes:
 The outcomes of this sprint are outlined below:
 * outcome 1
