@@ -1,18 +1,40 @@
-[<-- Back to Wiki Main Page](https://github.com/Zacham17/CNCS-Capstone/wiki)\
-\
-This page will be populated with information regarding the third sprint. The third sprint will focus on implementing pattern recognition to correlate SIEM events with tickets to make resolving tickets easier and more efficient.
+[<-- Back to Wiki Main Page](https://github.com/Zacham17/CNCS-Capstone/wiki)
 
+# Deliverable Statement
+The third sprint will focus on the development and implementation of a keyword recognition program/script to analyze logs and events gathered by the Elastic Stack. The ticketing system will then use what is gathered by the keyword recognition script to add notes to tickets stating if there was anything found relating to the issues brought up in the tickets submitted by users. The idea is that this will help with ticket resolution.
+
+# Objectives
+The objectives for Sprint 2 of the project are as follows:
+* Capstone Implementation Week 8 Reflection
+* Capstone Implementation Week 9 Reflection
+* Capstone Implementation Week 10 Reflection
+* Capstone Implementation Week 11 Reflection
+* Meet with capstone Advisor to discuss progress
+* Develop a keyword recognition system to read logs and recorded events from the Elastic Stack
+* Begin implementing the 
+
+The steps taken to reach the objectives above can be seen in the tasks section.
+
+# Tasks
+Tasks for Sprint 3 can be found on the [Project Kanban Board](https://github.com/users/Zacham17/projects/2/views/1?sliceBy%5Bvalue%5D=Capstone+Implementation+Sprint+3). They can also be found on the [Issues Page](https://github.com/Zacham17/CNCS-Capstone/milestone/5).
+
+Tasks that were completed in this sprint so far are:
+- [Kickoff Meeting(S3)](https://github.com/Zacham17/CNCS-Capstone/issues/35)
 
 ## Progress
-This section will outline progress made in this sprint
+This section will contain weekly progress updates made in this sprint.
+
+### Sprint 3 Week 1
+During Sprint 3 Week 1, I was unfortunately feeling under the weather, so I took a lot of time to rest to feel better, which unfortunately took away time to spend working on the project. This week, I was able to do more light research on keyword recognition and make a very basic keyword recognition script to test the concept. Moving forward, I will be able to expand the script to read elasticsearch logs and events and scan the contents for specific words and events. The reflection for this week is linked below.
+
+**Reflection:**
+[[Sprint 2 Week 1 Reflection]]
+
+***
 
 
-## Files and Configuration
-This section will contain links to code and configuration used in this sprint
+## Outcomes:
+The outcomes of this sprint are outlined below:
+(This section will be updated as the sprint progresses)
 
-
-## Outcomes
-This section will include outcomes for this sprint
-
-## Reflection
-This section will include my reflection for this sprint
+## References:
