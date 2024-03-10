@@ -28,7 +28,7 @@ This section will contain weekly progress updates made in this sprint.
 During Sprint 3 Week 1, I was unfortunately feeling under the weather, so I took a lot of time to rest to feel better, which unfortunately took away time to spend working on the project. This week, I was able to do more light research on keyword recognition and make a very basic keyword recognition script to test the concept. Moving forward, I will be able to expand the script to read elasticsearch logs and events and scan the contents for specific words and events. The reflection for this week is linked below.
 
 **Reflection:**
-[[Sprint 2 Week 1 Reflection]]
+[[Sprint 3 Week 1 Reflection]]
 
 ***
 
