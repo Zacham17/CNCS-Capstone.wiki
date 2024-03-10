@@ -56,5 +56,3 @@ The outcomes of this sprint are outlined below:
 * Rerouted the project to focus more on developing and implementing Keyword recognition features for future use.
 * Learned more about developing a Keyword recognition tool/program as well as how data is stored for Elastic Stack
 * Developed a workflow plan for Sprint 3 and the development of a Keyword recognition program.
-
-## References:
