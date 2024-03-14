@@ -32,6 +32,13 @@ During Sprint 3 Week 1, I was unfortunately feeling under the weather, so I took
 
 ***
 
+### Sprint 3 Week 2
+During Sprint 3 Week 2, I continued working on developing a keyword recognition script for the project. Last week, I had created a very basic script to check a file for specific words and output lines containing the specified words. This week, I focused on analyzing log files using my script. I did this by using regular expressions to read an input file, and then output any desired information. Additionally, I found that there is a python module for elasticsearch that allows for queries to be made against information that is gathered by elasticsearch, using python. I will be exploring this module in the next week of the sprint to help me develop a keyword recognition script to use with elasticsearch. The reflection for this week is linked below.
+
+**Reflection:**
+[[Sprint 3 Week 2 Reflection]]
+
+***
 
 ## Outcomes:
 The outcomes of this sprint are outlined below:
