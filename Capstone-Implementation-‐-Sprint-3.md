@@ -40,6 +40,11 @@ During Sprint 3 Week 2, I continued working on developing a keyword recognition 
 
 ***
 
+### Sprint 3 Week 3
+
+**Update Meeting Notes**
+[[Sprint 3 Update Meeting Notes]]
+
 ## Outcomes:
 The outcomes of this sprint are outlined below:
 (This section will be updated as the sprint progresses)
