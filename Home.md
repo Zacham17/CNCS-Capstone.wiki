@@ -46,7 +46,10 @@ Linked below is a dependency table, consisting of what the project will require 
 
 ## Sprints
 The pages linked below outline progress made and weekly reflections for each sprint.
-- [Sprint 1](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-1)
-- [Sprint 2](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-2)
-- [Sprint 3](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-3)
-- [Sprint 4](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-4)
+### [🔗Sprint 1](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-1)
+Sprint 1 consists of tasks to complete the setup and preparation of the testing environment, in addition to research regarding the future of the project. This primarily involved the installation of the elastic stack and its components.
+### [🔗Sprint 2](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-2)
+Sprint 2 focused on updating the GitHub wiki for the capstone project, finishing elastic stack installation, and researching potential methods/skills needed for SIEM integration into the ticketing system
+### [🔗Sprint 3](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-3)
+Sprint 3 entails the development of a keyword recognition script to gather information from the Elastic Stack, and then parse through it and sort it to be referenced by the ticketing system.
+### [🔗Sprint 4](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-4)
