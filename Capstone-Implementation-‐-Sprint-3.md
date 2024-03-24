@@ -41,7 +41,7 @@ During Sprint 3 Week 2, I continued working on developing a keyword recognition 
 ***
 
 ### Sprint 3 Week 3
-During Sprint 3 Week 2, I continued working on developing a keyword recognition script for the project. This week, I was able to create a script to query information from Elasticsearch and its indexes, and output the results into a file. Additionally I met with my capstone advisor to discuss project progress. The meeting notes are linked below.
+During Sprint 3 Week 3, I continued working on developing a keyword recognition script for the project. This week, I was able to create a script to query information from Elasticsearch and its indexes, and output the results into a file. Additionally I met with my capstone advisor to discuss project progress. The meeting notes are linked below.
 
 **Update Meeting Notes**
 [[Sprint 3 Update Meeting Notes]]
