@@ -64,5 +64,8 @@ The outcomes of this sprint are outlined below:
 (This section will be updated as the sprint progresses)
 
 
+Files for this sprint can be found [here](https://github.com/Zacham17/CNCS-Capstone/tree/main/Implementation%20Sprint%203).
+
+
 
 ## References/Resources:
