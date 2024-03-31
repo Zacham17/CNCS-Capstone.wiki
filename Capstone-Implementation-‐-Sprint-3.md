@@ -50,6 +50,8 @@ During Sprint 3 Week 3, I continued working on developing a keyword recognition 
 The reflection for week 3 can be found below:
 [[Sprint 3 Week 3 Reflection]]
 
+***
+
 ### Sprint 3 Week 4
 During Sprint 3 Week 4
 
