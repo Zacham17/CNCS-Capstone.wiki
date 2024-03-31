@@ -63,4 +63,4 @@ The outcomes of this sprint are outlined below:
 
 
 
-## References:
+## References/Resources:
