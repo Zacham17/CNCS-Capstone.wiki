@@ -72,7 +72,13 @@ During Sprint 3 Week 4, I kept improving my scripts to query Elasticsearch and p
 
 ## Outcomes:
 The outcomes of this sprint are outlined below:
-(This section will be updated as the sprint progresses)
+
+- Sprint 3, Week 1, 2, 3, and 4 reflections/progress updates completed.
+- Met with Capstone advisor to discuss project progress and future plans. This conversation focused on timeline, goals, progress, and staying on track.
+- Sent my capstone advisor a progress update email to stay on track and record sprint progress going into week 4 of the sprint.
+- Iteratively created scripts to query Elasticsearch, improving on the script with each iteration. End result is a script that can query elasticsearch for all entries in the past week, and save results in a JSON file.
+- Iteratively created scripts to read and analyze the elasticsearch query results, improving on the script with each iteration. End result is a script that can parse through elasticsearch query results to identify failed connections and downed services, and report which services are down.
+- Set goals for sprint 4, and determined what I need to/want to work on during the sprint. This includes finishing parsing scripts and implementation into the ticketing system.
 
 
 Files for this sprint can be found [here](https://github.com/Zacham17/CNCS-Capstone/tree/main/Implementation%20Sprint%203).
@@ -80,3 +86,8 @@ Files for this sprint can be found [here](https://github.com/Zacham17/CNCS-Capst
 
 
 ## References/Resources:
+- [Stack Overflow - Find keywords in a text file python](https://stackoverflow.com/questions/48278476/find-keywords-in-a-text-file-python)
+- [PyNative](https://pynative.com/python-search-for-a-string-in-text-files/)
+- [Elastic Documentation](https://www.elastic.co/guide/en/elasticsearch/client/python-api/current/overview.html)
+- [Python Elasticsearch Client Documentation](https://elasticsearch-py.readthedocs.io/en/v8.12.1/)
+- [Stack Overflow - How to get all documents under an elasticsearch index with python client](https://stackoverflow.com/questions/50210299/how-to-get-all-documents-under-an-elasticsearch-index-with-python-client)
