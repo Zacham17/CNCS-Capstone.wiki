@@ -1,0 +1,15 @@
+[<-- Back to Sprint 3 Main Page](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-3)
+
+This reflection is for Week 4 of Sprint 3, which is also Week 11 of the Capstone Implementation Period.
+
+## Accomplishments/Tasks
+During Sprint 3 Week 4, I kept improving my scripts to query Elasticsearch and parse the results. I made good progress on this from and and very close to being ready to forward the data into my ticketing system. I developed the multiple scripts in iterations, getting better with each one. Overall, I have developed three major iterations of scripts. The first iteration was just testing keyword recognition in python. The second iteration contains basic elasticsearch querying with python and a basic script to read through the information queried and recognize failed connections. The third iteration of scripts includes multiple scripts that take different approached to querying information from elasticsearch. This includes a "scroll method", "search by page" method, and a method to only query for events from the past week. The third iteration also contains a more developed script to parse through the information queried by finding down services and reporting the information about which services are down and when.
+
+## Challenges
+A challenge that I faced this week was querying more than 10000 elasticsearch entries. This sounds like a lot, but elasticsearch is constantly collecting information, so this number becomes small after some time. By default an elasticsearch query can only show 10000 results, but I needed more to be gathered, so I had to find a way to overcome this. This was a setback, but I did eventually discover a method to query as many results as I needed, which is through a method called "scrolling". There is also a method I found called "search by page". This allowed me to gather more entries and get more accurate results from my parser script.
+
+## Professional and Personal Development
+This week, I struggled a bit with time management. I had trouble finding time at the beginning of the week to work on the project, so I backloaded a lot of the work for this week on the last three days of the week, which means I put a lot of hours into the project in a less spread out amount of time, which was more tiring. I think being able to recognize this is development. I also learned a lot more this week about how elasticsearch querying works with python and how the queries are shown in JSON. I am getting better at understanding python, elasticsearch, and queries.
+
+## Thoughts and Ideas
+Moving into sprint 4, I will spend a short time, finalizing my script to parse through the elasticsearch query results, and I will primarily focus on showing this information in the ticketing system. This should be fairly straight forward since I will be able to run all of the scripts on the same system as the ticketing system, which would make all the files local for Django to utilize. Additionally, I may look into embedding a simplified version of the kibana dashboard for heartbeat in the ticketing system for better visuals.
