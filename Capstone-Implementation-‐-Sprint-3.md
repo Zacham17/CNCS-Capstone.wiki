@@ -19,30 +19,18 @@ The steps taken to reach the objectives above can be seen in the tasks section.
 Tasks for Sprint 3 can be found on the [Project Kanban Board](https://github.com/users/Zacham17/projects/2/views/1?sliceBy%5Bvalue%5D=Capstone+Implementation+Sprint+3). They can also be found on the [Issues Page](https://github.com/Zacham17/CNCS-Capstone/milestone/5).
 
 Tasks that were completed in this sprint so far are:
-[Kickoff Meeting(S3)](https://github.com/Zacham17/CNCS-Capstone/issues/35)
-
-[Week 1 Progress Report(S3)](https://github.com/Zacham17/CNCS-Capstone/issues/36)
-
-[Keyword Recognition Development(S3W1)](https://github.com/Zacham17/CNCS-Capstone/issues/64)
-
-[Keyword Recognition Development(S3W2)](https://github.com/Zacham17/CNCS-Capstone/issues/65)
-
-[Week 2 Progress Report(S3)](https://github.com/Zacham17/CNCS-Capstone/issues/37)
-
-
-[Update Meeting(S3)](https://github.com/Zacham17/CNCS-Capstone/issues/69)
-
-[Practice Elasticsearch Queries with Python](https://github.com/Zacham17/CNCS-Capstone/issues/68)
-
-[Keyword Recognition Development(S3W3)](https://github.com/Zacham17/CNCS-Capstone/issues/66)
-
-[Keyword Recognition Research](https://github.com/Zacham17/CNCS-Capstone/issues/67)
-
-[Week 3 Progress Report(S3)](https://github.com/Zacham17/CNCS-Capstone/issues/38)
-
-[Advisor Update Email](https://github.com/Zacham17/CNCS-Capstone/issues/70)
-
-[Keyword Recognition Development(S3W4)](https://github.com/Zacham17/CNCS-Capstone/issues/72)
+- [Kickoff Meeting(S3)](https://github.com/Zacham17/CNCS-Capstone/issues/35)
+- [Week 1 Progress Report(S3)](https://github.com/Zacham17/CNCS-Capstone/issues/36)
+- [Keyword Recognition Development(S3W1)](https://github.com/Zacham17/CNCS-Capstone/issues/64)
+- [Keyword Recognition Development(S3W2)](https://github.com/Zacham17/CNCS-Capstone/issues/65)
+- [Week 2 Progress Report(S3)](https://github.com/Zacham17/CNCS-Capstone/issues/37)
+- [Update Meeting(S3)](https://github.com/Zacham17/CNCS-Capstone/issues/69)
+- [Practice Elasticsearch Queries with Python](https://github.com/Zacham17/CNCS-Capstone/issues/68)
+- [Keyword Recognition Development(S3W3)](https://github.com/Zacham17/CNCS-Capstone/issues/66)
+- [Keyword Recognition Research](https://github.com/Zacham17/CNCS-Capstone/issues/67)
+- [Week 3 Progress Report(S3)](https://github.com/Zacham17/CNCS-Capstone/issues/38)
+- [Advisor Update Email](https://github.com/Zacham17/CNCS-Capstone/issues/70)
+- [Keyword Recognition Development(S3W4)](https://github.com/Zacham17/CNCS-Capstone/issues/72)
 
 ## Progress
 This section will contain weekly progress updates made in this sprint.
