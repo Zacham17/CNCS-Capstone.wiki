@@ -11,7 +11,7 @@ The objectives for Sprint 2 of the project are as follows:
 * Capstone Implementation Week 11 Reflection
 * Meet with capstone Advisor to discuss progress
 * Develop a keyword recognition system to read logs and recorded events from the Elastic Stack
-* Begin implementing the 
+* Begin implementing the keyword recognition functionality into the ticketing system.
 
 The steps taken to reach the objectives above can be seen in the tasks section.
 
