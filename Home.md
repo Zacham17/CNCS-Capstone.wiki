@@ -11,6 +11,13 @@ This wiki will cover the capstone brainstorming, development, and execution proc
 <br>  
 
 <h1 align="center">
+Capstone Overview
+</h1>
+This capstone project is a Proof of Concept(POC) project, that aims to demonstrate how implementing the functionality of a SIEM system into a helpdesk ticketing system can improve ticket resolution times and problem identification. The inspiration for this project comes from the observations that I've made in helpdesk environments, noticing that sometimes it can be difficult to quickly identify the source of issues reported in tickets. This leads to unanswered and long lasting tickets sitting in a ticket queue. By incorporating SIEM functionality, sources of issues could be identified by the SIEM system and a visualization of this issue identification can be added to ticketing systems, directly presenting potential issue sources to the support team. This reduces the time searching for the sources of issues and leads to a more productive helpdesk environment.
+
+This proof of concept project will demonstrate the integration of SIEM functionality into a ticketing system using a Django web application to simulate a ticketing system, and the Elastic Stack to integrate into the ticketing system. This will demonstrate how directly being able to view issue sources(such as downed systems or services), can improve ticket resolution times.
+
+<h1 align="center">
 Capstone Design
 </h1>
 Here you can find quick access to different stages of my Capstone Development process
