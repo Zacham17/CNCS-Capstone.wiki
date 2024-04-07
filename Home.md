@@ -53,3 +53,4 @@ Sprint 2 focused on updating the GitHub wiki for the capstone project, finishing
 ### [🔗Sprint 3](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-3)
 Sprint 3 entails the development of a keyword recognition script to gather information from the Elastic Stack, and then parse through it and sort it to be referenced by the ticketing system.
 ### [🔗Sprint 4](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-4)
+Sprint 4 consists of finalizing scripts to parse through gathered elasticsearch data and integrating the findings from the elasticsearch SIEM system into the ticketing system webpage. As the final sprint, this sprint also entails the created of a final project presentation and demonstration.
