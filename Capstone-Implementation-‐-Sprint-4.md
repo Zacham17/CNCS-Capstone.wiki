@@ -35,7 +35,7 @@ During Sprint 4 Week 1, I focused on brainstorming feasible methods of incorpora
 ***
 
 ### Sprint 4 Week 2
-During Sprint 4 Week 2,  The full reflection for this week is linked below:
+During Sprint 4 Week 2, I worked extensively on improving the parsing script to get it to a fully functional state, and I also spent a lot of time integrating the results of the parsing script and the SIEM functionality into the ticketing system website. I worked on embedding the results of the parsing script into the web page, so they are viewable when reading ticket contents. I additionally learned more about creating Kibana dashboards to visualize specific data. The full reflection for this week is linked below:
 
 **Reflection:**
 [[Sprint 4 Week 2 Reflection]]
