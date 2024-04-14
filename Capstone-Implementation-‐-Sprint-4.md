@@ -34,6 +34,14 @@ During Sprint 4 Week 1, I focused on brainstorming feasible methods of incorpora
 
 ***
 
+### Sprint 4 Week 2
+During Sprint 4 Week 2,  The full reflection for this week is linked below:
+
+**Reflection:**
+[[Sprint 4 Week 2 Reflection]]
+
+***
+
 ## Outcomes:
 The outcomes of this sprint will be outlined below:
 
