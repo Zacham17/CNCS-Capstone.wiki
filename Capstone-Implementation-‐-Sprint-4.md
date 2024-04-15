@@ -45,6 +45,8 @@ During Sprint 4 Week 2, I worked extensively on improving the parsing script to 
 ### Sprint 4 Week 3
 During Sprint 4 Week 2, I.....[To Be continued...]
 
+**Update Meeting Notes:** [[Sprint 4 Update Meeting Notes]]
+
 **Reflection:**
 [[Sprint 4 Week 3 Reflection]]
 
