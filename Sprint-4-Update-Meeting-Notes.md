@@ -1,0 +1,10 @@
+[<-- Back to Sprint 4 Main Page](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-4)
+## Meeting Date and Time
+4/15/2024
+1:40 PM - 2:00 PM
+
+# Progress Discussed:
+Since the last meeting, I made a lot of progress in this project. I completely overhauled the parsing script to gather specified information from the queried elasticsearch data and the results of that parsing script are output into a file. The troubleshooting and development of the parsing script was an arduous process that took very much trial and error before becoming the script that I intended it to be. In addition to finishing the development of the parsing script, I also updated the Django ticketing system web application web page to have a sliding window that contains four embedded kibana dashboards(Filebeat, Auditbeat, Metricbeat, and Heartbeat). I also added the contents of the parsing script results file to the web page. These final developments enforce the goal behind the capstone project, which is to improve ticket resolution by providing easy access to information that could be relevant to solving issues reported in the tickets. 
+
+# Thoughts for the Future:
+In this meeting my advisor expressed that the project is coming along nicely, and all that needs to be done at this point when it comes to technical progress is small tweaks and improvements on the website. This can include visual improvements such as the introduction of a dark mode. Aside from technical developments, I discussed the time of the presentation period for the capstone project, which will be 8:00AM-11:00AM on 4/28. To prepare for the end of the capstone project, I will be polishing my github, updating files in my repository, and creating a final presentation/demonstration to show the functionality and concept behind my capstone project. I told my advisor about these objectives and he agreed that they are good achievable final objectives to close out the project.
