@@ -22,6 +22,16 @@ Tasks for Sprint 4 can be found on the [Project Kanban Board](https://github.com
 
 Tasks that were completed in this sprint so far are:
 - [Kickoff Meeting(S4)](https://github.com/Zacham17/CNCS-Capstone/issues/40)
+- [Create Heartbeat Kibana Dashboard](https://github.com/Zacham17/CNCS-Capstone/issues/79)
+- [Update Meeting(S4)](https://github.com/Zacham17/CNCS-Capstone/issues/78)
+- [Finalize Parsing Script](https://github.com/Zacham17/CNCS-Capstone/issues/73)
+- [Embed Kibana Dashboards on Webpage](https://github.com/Zacham17/CNCS-Capstone/issues/74)
+- [Week 1 Progress Report(S4)](https://github.com/Zacham17/CNCS-Capstone/issues/41)
+- [Week 2 Progress Report(S4)](https://github.com/Zacham17/CNCS-Capstone/issues/42)
+- [Add Parsing results into the ticketing system](https://github.com/Zacham17/CNCS-Capstone/issues/77)
+- [Website Cosmetic Updates](https://github.com/Zacham17/CNCS-Capstone/issues/80)
+- [Add Capstone Files to Github](https://github.com/Zacham17/CNCS-Capstone/issues/76)
+- [Week 3 Progress Report(S4)](https://github.com/Zacham17/CNCS-Capstone/issues/43)
 
 ## Progress
 This section contains weekly progress updates and reflections made in this sprint.
@@ -43,7 +53,7 @@ During Sprint 4 Week 2, I worked extensively on improving the parsing script to 
 ***
 
 ### Sprint 4 Week 3
-During Sprint 4 Week 2, I.....[To Be continued...]
+During Sprint 4 Week 2, I started by meeting with my capstone advisor to discuss my project and and closing tasks. We discussed working on making my website look nicer and polishing my github content. In this week, I heavily worked on improving the user experience of my capstone by implementing cosmetic enhancements to the web interface for the ticketing system and integrated SIEM components. I made visual improvements to how buttons look, how the results of my parsing script look in the website, and I added a dark mode to my website. I also made final improvements on my parsing script and I have begun a final presentation for this project. Additionally, I have started adding a page to my Capstone Project github to include all information on how to replicate the project. The meeting notes from my meeting with my capstone advisor, and the reflection for this week are linked below.
 
 **Update Meeting Notes:** [[Sprint 4 Update Meeting Notes]]
 
