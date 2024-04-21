@@ -64,10 +64,21 @@ During Sprint 4 Week 2, I started by meeting with my capstone advisor to discuss
 
 ## Outcomes:
 The outcomes of this sprint will be outlined below:
-
+- Sprint 4, Week 1, 2, and 3 reflections/progress updates completed.
+- Met with Capstone advisor to discuss project progress and future plans. This conversation focused on finishing touches and final presentation.
+- The script to parse through Elasticsearch data is complete and fully functional.
+  - The metricbeat function is now reliable
+  - The script no longer fails when working with new datasets.
+- The ticketing system website has been heavily updated and now includes:
+  - Dark Mode toggle that stay persistent between pages
+  - Visually improved buttons
+  - A section to display the results of the Elasticsearch data parsing script.
+  - A button to dynamically refresh the section showing the parsing script results without refreshing the whole page
+  - Added "back" button on ticket pages to easily navigate back to the main view
+- Final Presentation Begun
+- Github polishing in progress.
 
 Files for this sprint can be found [here](https://github.com/Zacham17/CNCS-Capstone/tree/main/Implementation%20Sprint%204).
-
 
 
 ## References/Resources:
