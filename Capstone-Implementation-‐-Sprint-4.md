@@ -32,6 +32,7 @@ Tasks that were completed in this sprint so far are:
 - [Website Cosmetic Updates](https://github.com/Zacham17/CNCS-Capstone/issues/80)
 - [Add Capstone Files to Github](https://github.com/Zacham17/CNCS-Capstone/issues/76)
 - [Week 3 Progress Report(S4)](https://github.com/Zacham17/CNCS-Capstone/issues/43)
+- [Progress Demonstration(S4)](https://github.com/Zacham17/CNCS-Capstone/issues/44)
 
 ## Progress
 This section contains weekly progress updates and reflections made in this sprint.
