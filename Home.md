@@ -72,6 +72,7 @@ Sprint 4 consists of finalizing scripts to parse through gathered elasticsearch 
 Final Results
 </h1>
 The purpose of this capstone project is to demonstrate how adding SIEM functionality into a ticketing system can streamline ticket resolution by helping to identify the sources of issues reported in tickets. This is useful because issue identification is a required and major portion of the ticketing system experience. When issues are reported in a helpdesk ticket, one of the first courses of action is to identify the source of the issue. Sometimes this might involve communicating with someone else with more access to systems, or with a client themselves, and sometimes this takes a while, which can lead to tickets being forgotten or left clogging the queue. By having easy access to SIEM functionality, certain issues could be identified immediately, meaning resolving the ticket will be quicker and easier.
+<br>  
 
 The following linked pages include information to setup and environment similar to what I have done for this project, develop a basic ticketing system with SIEM integration using the Elastic Stack, and use python scripts to query and parse through information from Elasticsearch.
 <h2 align="center">
