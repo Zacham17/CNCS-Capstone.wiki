@@ -4,7 +4,7 @@ This page will contain various guides on how to replicate the final result for t
 
 
 
-1️⃣ First Major Step
+# 1️⃣ First Major Step
 
 
-2️⃣ Second Major Step
+# 2️⃣ Second Major Step
