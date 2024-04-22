@@ -37,7 +37,7 @@ To begin the configuration of the Elastic Stack, the three main components, "Ela
 Next, we will install the Beats services for the Elastic Stack. These are services that monitor different aspects of the monitored elastic stack. The beats that we will be installing are Auditbeat, Metricbeat, Heartbeat, and Filebeat. Use the guide linked below for instructions on how this was done for this project.\
 <br>  
 
-**Stage 2:** [[Elastic Stack (ELK) Installation]]
+**Stage 2:** [[Elastic Stack Beats Installation and Setup]]
 
 
 # 2️⃣ Web Server - Django Installation and Setup
