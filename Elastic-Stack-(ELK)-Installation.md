@@ -1,54 +1,58 @@
-The following guide will outline how to install Elasticsearch, Kibana, and Logstash, and configure them to use self signed certificates.
+[<-- Back to Project Replication Page](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%E2%9C%8D%EF%B8%8FProject-Replication%E2%9C%8D%EF%B8%8F%F0%9F%94%97)
+
+The following guide will outline how to install Elasticsearch, Kibana, and Logstash, for this project, and configure them to use self signed certificates. This guide will also contain the steps to set up the use of self-signed certificates on the elastic stack.
 
 # Elasticsearch Installation:
 Official Elastic Documentation found [here](https://www.elastic.co/guide/en/elasticsearch/reference/8.10/deb.html)
 
-The following steps were taken to install Elasticsearch in Linux:
+The following steps were taken to install Elasticsearch on the Elastic Stack Server. They outline commands used to install and configure Elasticsearch. Please note that the commands were all run on the Elastic Stack Server running ubuntu.
 
-**1. Update the system:**
+**Step 1. Update the system:**
 ```
 sudo apt get update
 ```
 <br>  
 
-**2. Download the required keys:**
+**Step 2. Download the required keys from the elastic servers:**
 ```
 wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo gpg --dearmor -o /usr/share/keyrings/elasticsearch-keyring.gpg
 ```
 <br>  
 
-**3. Install required packaged:**
+**Step 3. Install required packages for elasticsearch:**
 ```
 sudo apt-get install apt-transport-https
 ```
 <br>  
 
-**4. Save the repository definition to "/etc/apt/sources.list.d/elastic-8.x.list":**
+**Step 4. Save the repository definition to "/etc/apt/sources.list.d/elastic-8.x.list":**
 ```
 echo "deb [signed-by=/usr/share/keyrings/elasticsearch-keyring.gpg] https://artifacts.elastic.co/packages/8.x/apt stable main" | sudo tee /etc/apt/sources.list.d/elastic-8.x.list
 ```
 <br>  
 
-**5. Update again and Install Elasticsearch:**
+**Step 5. Update packages again and Install Elasticsearch:**
 ```
 sudo apt-get update && sudo apt-get install elasticsearch
 ```
-NOTE: The default user for elasticsearch is "elastic". When you install elasticsearch, you are given a password. Remember this password for later.
+💡 NOTE: The default user for elasticsearch is "elastic". When you install elasticsearch, you are given a password. Remember this password for later.
 <br>  
 
-**6. Change to root:**
+
+**Step 6. Change the active user to root:**
 ```
 sudo -i
 ```
 <br>  
 
-**7. Change directory:**
+**Step 7. Change the the /etc/elasticsearch directory:**\
+💡 This directory should have been created automatically when elasticsearch was installed. This directory is where the elasticsearch configuration file is located.
 ```
 cd /etc/elasticsearch
 ```
 <br>  
 
-**8. Edit configuration:**
+**Step 8. Edit the elasticsearch configuration:**
 ```
 nano elasticsearch.yml
 ```
@@ -59,46 +63,47 @@ Change/uncomment options shown below:
 	network.host: ELASTICSEARCH_HOST_IP
 	Http.port: 9200
 ```
-Close and save the file
+Save and close the file.
 <br>  
 
-**9. Change directory:**
+**Step 9. Change the working directory:**\
+💡 The /usr/share/elasticsearch/bin/ directory contains scripts to generate self-signed certificates. We will be using such scripts in the following steps.
 ```
 cd /usr/share/elasticsearch/bin/
 ```
 <br>  
 
-**10. Generate certificate authority certificates:**
+**Step 10. Generate certificate authority certificates:**
 ```
 ./elasticsearch-certutil ca --pem --out /etc/elasticsearch/certs/ca.zip
 ```
 <br>  
 
-**11. Change directory:**
+**Step 11. Change the the certs directory for elasticsearch:**
 ```
 cd /etc/elasticsearch/certs/
 ```
 <br>  
 
-**12. Install zip program:**
+**Step 12. Install the zip program if not already installed:**
 ```
 apt-get install -y zip
 ```
 <br>  
 
-**13. Unzip the created archive:**
+**Step 13. Unzip the created zip archive that was created from the certificate generation command:**
 ```
 unzip ca.zip
 ```
 <br>  
 
-**14. Change directory:**
+**Step 14. Change the working directory:**
 ``` 
 cd /usr/share/elasticsearch/bin
 ```
 <br>  
 
-**15: Create Elasticsearch Certificates(Execute each line individually):**
+**Step 15: Create Elasticsearch Certificates(Execute each line individually):**
 ```
 ./elasticsearch-certutil cert \
 > --out /etc/elasticsearch/certs/elastic.zip \
@@ -111,15 +116,15 @@ cd /usr/share/elasticsearch/bin
 ```
 <br>  
 
-**16. Change directory:**
+**Step 16. Change directory:**
 ```
 cd /etc/elasticsearch/certs/
 ```
 <br>  
 
-**17. Unzip the created archive:**
+**Step 17. Unzip the newly created ZIP archive:**
 ```
-Unzip elastic.zip
+unzip elastic.zip
 ```
 <br>  
 
@@ -129,11 +134,11 @@ cd /etc/elasticsearch
 ```
 <br>  
 
-**19. Edit configuration:**
+**19. Edit elasticsearch configuration:**
 ```
 nano elasticsearch.yml
 ```
-Change the following options:
+Change the following options to be the following:
 ```
 xpack.security.http.ssl:
   enabled: true
@@ -141,17 +146,19 @@ xpack.security.http.ssl:
   key: certs/elastic/elastic.key
   certificate_authorities: certs/ca/ca.crt
 ```
+💡 These options specify which certificates the elasticsearch service will use.
 Save and close the file
 <br>  
 
 
-**20. Change permissions of /etc/elasticsearch directory:**
+**Step 20. Change permissions of /etc/elasticsearch directory:**
 ```
 chown -R elasticsearch:elasticsearch .
 ```
+💡 This allows the elasticsearch service to own and access the directory.
 <br>  
 
-**21. Enable, Start, and check the status of Elasticsearch**
+**Step 21. Enable, Start, and check the status of Elasticsearch**
 ```
 Systemctl enable elasticsearch
 ```
@@ -161,27 +168,30 @@ Systemctl start elasticsearch
 ```
 Systemctl status elasticsearch
 ```
+💡 If successful, the output of the elasticsearch status check should show the service as "Active".
 <br>  
 
 
-### To Manually reset Elastic Password:
+### Manually Reset the Elastic Password:
+The following steps outline how to manually reset the password used to access the elasticsearch service. This can also be done from within the web portal that we will set up later, but this is a surefire method of changing the password.
 
-**1. Change directory:**
+**Step 1. Change directory:**\
+💡 Note: Before running the following commands, make sure you are sill the root user.
 ```
 cd /usr/share/elasticsearch/bin/
 ```
 <br>  
 
-**2. Run command to reset the password and follow the prompts**
+**Step 2. Run command to reset the password and follow the prompts**
 ```
 ./elasticsearch-reset-password -i -u elastic --url https://ELASTIC_HOST_IP:9200
 ```
-NOTE: Do NOT put “$” in a password for elastic. For some reason this will make future steps more difficult/impossible.
+⚠️NOTE: Do NOT put “$” in a password for elastic. For some reason this will make future steps more difficult/impossible when adding other elastic services.
 <br>  
 
-**3. Test with Curl:**
+**Step 3. Test connection to the elasticsearch service with Curl:**
 ```
-curl -X GET -u elastic:PASSWORD https://192.168.229.137:9200/ --cacert /etc/elasticsearch/certs/ca/ca.crt
+curl -X GET -u elastic:PASSWORD https://ELASTIC_SERVER_IP_ADDRESS_:9200/ --cacert /etc/elasticsearch/certs/ca/ca.crt
 ```
 
 ***
@@ -189,25 +199,26 @@ curl -X GET -u elastic:PASSWORD https://192.168.229.137:9200/ --cacert /etc/elas
 # Kibana Installation:
 Official Elastic Kibana Documentation found [here](https://www.elastic.co/guide/en/kibana/8.12/deb.html) 
 
-The following steps were taken to install Kibana in Linux:
+The following steps were taken to install Kibana on the Elastic Stack Server. They outline commands used to install and configure Kibana. Please note that the commands were all run on the Elastic Stack Server running ubuntu.
 
-**1. Update packages and install kibana:**
+**Step 1. Update packages and install kibana:**
 ```
 sudo apt-get update && sudo apt-get install kibana
 ```
+💡 Since we already downloaded the necessary keys and packages for the elastic stack, we don't have to do that again. This is why we can just start installing Kibana.
 <br>  
 
-**2. Change directory:**
+**Step 2. Change the the kibana directory:**
 ```
 cd /etc/kibana
 ```
 <br>  
 
-**3. Edit configuration:**
+**Step 3. Edit the Kibana configuration:**
 ```
 nano kibana.yml
 ```
-Change/uncomment options as shown below:
+Now Change/uncomment options as shown below:
 ```
 	Server.port: 5601
 	Server.host: “0.0.0.0”
@@ -215,28 +226,30 @@ Change/uncomment options as shown below:
 ```
 <br>  
 
-**4. Make a certs directory and move into it:**
+**Step 4. Make a certs directory and move into it:**
 ```
 mkdir certs
 ```
 ```
 cd certs
 ```
+💡 The current working directory should now be /etc/kibana/certs
 <br>  
 
-**5. Make another directory for certificates:**
+**Step 5. Make another directory for certificates:**
 ```
 mkdir capstoneCert
 ```
+💡 You can name this directory whatever you like, but make sure you remember the name of the directory when referencing it in configuration files.
 <br>  
 
-**6. Change Directory:**
+**Step 6. Change Directory:**
 ```
 cd /usr/share/elasticsearch/bin
 ```
 <br>  
 
-**7. Create Kibana Certificates(Execute each line individually):**
+**Step 7. Create Kibana Certificates(Execute each line individually):**
 ``` 
 ./elasticsearch-certutil cert \
 > --out /etc/kibana/certs/capstoneCert/kibana.zip \
@@ -249,29 +262,29 @@ cd /usr/share/elasticsearch/bin
 ```
 <br>  
 
-**8. Change Directory:**
+**Step 8. Change Directory:**
 ```
 cd /etc/kibana/certs/capstoneCert/
 ```
 <br>  
 
-**9. Extract the created archive:**
+**Step 9. Extract the created ZIP archive:**
 ```
 unzip kibana.zip
 ```
 <br>  
 
-**10. Change directory:**
+**Step 10. Change directory:**
 ```
 cd /etc/kibana
 ```
 <br>  
 
-**11. Edit configuration:**
+**Step 11. Edit configuration:**
 ```
 nano kibana.yml
 ```
-Change/uncomment the options below:
+Now Change/uncomment the options below:
 ```
 server.ssl.enabled: true
 server.ssl.certificateAuthorities: ["/etc/elasticsearch/certs/ca/ca.crt"]    
@@ -280,77 +293,79 @@ server.ssl.key: /etc/kibana/certs/capstoneCert/kibana/kibana.crt
 
 elasticsearch.hosts: ["https://192.168.229.137:9200"]
 ```
+💡 These options specify which certificates elasticsearch will use to interact with kibana.
 <br>  
 
-**12. Change Directory: **
+**Step 12. Change Directory: **
 ```
 cd /usr/share/elasticsearch/bin/
 ```
 <br>  
 
-**13. Created a kibana token:**
+**Step 13. Create a kibana token:**
 ```
 ./elasticsearch-service-tokens  create elastic/kibana kibana_token
 ```
-NOTE: Save the token that is generated by this command for later
+❗ IMPORTANT: Save the token that is generated by this command for later
 <br>  
 
-**14. Change permissions:**
+**Step 14. Change permissions for the generated tokens:**
 ```
 chown -R elasticsearch:elasticsearch service_tokens 
 ```
 <br>  
 
-**15. Restart Elasticsearch:**
+**Step 15. Restart Elasticsearch to for configuration changes to take effect.:**
 ```
 systemctl restart elasticsearch
 ```
 <br>  
 
-**16. Test connection again using curl:**
+**Step 16. Test connection again using curl:**
 ```
-curl -X GET -u elastic:PASSWORD https://192.168.229.137:9200/ --cacert /etc/elasticsearch/certs/ca/ca.crt
+curl -X GET -u elastic:PASSWORD https://ELASTIC_SERVER_IP:9200/ --cacert /etc/elasticsearch/certs/ca/ca.crt
 ```
+💡 Replace "PASSWORD" with the password that you set for the elastic user earlier.
 <br>  
 
-**17. Change directory:**
+**Step 17. Change directory:**
 ```
 cd /usr/share/kibana/bin/
 ```
 <br>  
 
 
-**18. Use the token to create the keystore:**
+**Step 18. Use the token to create a keystore:**
 ```
 ./kibana-keystore add elasticsearch.serviceAccountToken
 ```
-NOTE: When prompted for a token, use the one generated previously.
+❗ NOTE: When prompted for a token, use the one generated previously that we saved for later.
 <br>  
 
-**19. Change directory:**
+**Step 19. Change directory:**
 ```
 cd /etc/kibana
 ```
 <br>  
 
-**20. Change configuration:**
+**Step 20. Edit kibana configuration:**
 ```
 nano kibana.yml
 ```
-Change/uncomment the following options:
+Now Change/uncomment the following options:
 ```
 elasticsearch.ssl.certificateAuthorities: [ "/etc/elasticsearch/certs/ca.crt"]
 	elasticsearch.ssl.verificationMode: full
 ```
 <br>  
 
-**21. Edit permissions:**
+**Step 21. Edit permissions of the /etc/kibana directory to give the kibana user access:**
 ```
 chown -R kibana:kibana ./
 ```
 <br>  
 
-**22. Enable, start, and check the status of kibana:**
+**Step 22. Enable, start, and check the status of kibana:**
 ```
 systemctl enable kibana
 ```
@@ -358,26 +373,31 @@ systemctl enable kibana
 systemctl start kibana
 ```
 ```
-systemctl stayus kibana
+systemctl status kibana
 ```
+💡 If successful, the output of the Kibana status check should show the service as "Active".
 
 ***
 
 # Logstash Installation:
 Official Elastic Logstash Documentation found [here](https://www.elastic.co/guide/en/logstash/current/installing-logstash.html)
 
-The following steps were taken to install Logstash in Linux:
+The following steps were taken to install Logstash on the Elastic Stack Server. They outline commands used to install Logstash. We will not be fully configuring Logstash for this project, as it is not a necessary component to demonstrate the functionality and purpose of the project. Please note that the commands outlined below were all run on the Elastic Stack Server running ubuntu.
 
-**1. Update packages and install logstash:**
+
+**Step 1. Update packages and install logstash:**
 ```
 sudo apt-get update && sudo apt-get install logstash
 ```
 <br>  
 
-**2. Enable and start logstash:**
+**Step 2. Enable and start logstash:**
 ```
 sudo systemctl enable logstash
 ```
 ```
 Sudo systemctl start logstash
 ````
+
+### End Notes:
+Congratulations! You've completed the first portion of replicating this project. You can move onto the next main step on the [Project Replication Page](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%E2%9C%8D%EF%B8%8FProject-Replication%E2%9C%8D%EF%B8%8F%F0%9F%94%97). 
