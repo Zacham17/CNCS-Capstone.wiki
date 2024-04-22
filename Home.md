@@ -64,3 +64,19 @@ Sprint 2 focused on updating the GitHub wiki for the capstone project, finishing
 Sprint 3 entails the development of a keyword recognition script to gather information from the Elastic Stack, and then parse through it and sort it to be referenced by the ticketing system.
 ### [🔗Sprint 4](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-4)
 Sprint 4 consists of finalizing scripts to parse through gathered elasticsearch data and integrating the findings from the elasticsearch SIEM system into the ticketing system webpage. As the final sprint, this sprint also entails the created of a final project presentation and demonstration.
+
+***
+
+<h1 align="center">
+Final Results
+</h1>
+The purpose of this capstone project is to demonstrate how adding SIEM functionality into a ticketing system can streamline ticket resolution by helping to identify the sources of issues reported in tickets. This is useful because issue identification is a required and major portion of the ticketing system experience. When issues are reported in a helpdesk ticket, one of the first courses of action is to identify the source of the issue. Sometimes this might involve communicating with someone else with more access to systems, or with a client themselves, and sometimes this takes a while, which can lead to tickets being forgotten or left clogging the queue. By having easy access to SIEM functionality, certain issues could be identified immediately, meaning resolving the ticket will be quicker and easier.
+
+The following linked pages include information to setup and environment similar to what I have done for this project, develop a basic ticketing system with SIEM integration using the Elastic Stack, and use python scripts to query and parse through information from Elasticsearch.
+<h2 align="center">
+[[🔗Project Replication🔗]]
+</h2>
+
+<h2 align="center">
+[[🔗Usage Documentation🔗]]
+</h2>
