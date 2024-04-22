@@ -7,9 +7,9 @@ Welcome to the CNCS-Capstone wiki!
 This wiki will cover the capstone brainstorming, development, and execution processes for my CNCS Capstone Project. This repository will evolve over the course of the next year. This page contains all capstone content, including the capstone design and capstone implementation.
 
 * [Capstone Design](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-design)
-* [Capstone Implementation](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-implementation)
-<br>  
+* [Capstone Implementation](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-implementation)  
 * [Final Results](https://github.com/Zacham17/CNCS-Capstone/wiki#final-results)
+<br>  
 
 <h1 align="center">
 Capstone Overview
