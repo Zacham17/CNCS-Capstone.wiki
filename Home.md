@@ -9,6 +9,7 @@ This wiki will cover the capstone brainstorming, development, and execution proc
 * [Capstone Design](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-design)
 * [Capstone Implementation](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-implementation)
 <br>  
+* [Final Results](https://github.com/Zacham17/CNCS-Capstone/wiki#final-results)
 
 <h1 align="center">
 Capstone Overview
