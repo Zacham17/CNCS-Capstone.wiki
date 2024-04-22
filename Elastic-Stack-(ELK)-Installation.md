@@ -400,4 +400,4 @@ Sudo systemctl start logstash
 ````
 
 ### End Notes:
-Congratulations! You've completed the first portion of replicating this project. You can move onto the next main step on the [Project Replication Page](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%E2%9C%8D%EF%B8%8FProject-Replication%E2%9C%8D%EF%B8%8F%F0%9F%94%97). 
+Congratulations! You've completed the first portion of replicating this project. You can move onto the next state of the Elastic Stack Configuration on the [Project Replication Page](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%E2%9C%8D%EF%B8%8FProject-Replication%E2%9C%8D%EF%B8%8F%F0%9F%94%97). 
