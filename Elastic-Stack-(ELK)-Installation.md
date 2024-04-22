@@ -128,13 +128,13 @@ unzip elastic.zip
 ```
 <br>  
 
-**18. Change Directory**
+**Step 18. Change Directory**
 ```
 cd /etc/elasticsearch
 ```
 <br>  
 
-**19. Edit elasticsearch configuration:**
+**Step 19. Edit elasticsearch configuration:**
 ```
 nano elasticsearch.yml
 ```
@@ -296,7 +296,7 @@ elasticsearch.hosts: ["https://192.168.229.137:9200"]
 💡 These options specify which certificates elasticsearch will use to interact with kibana.
 <br>  
 
-**Step 12. Change Directory: **
+**Step 12. Change Directory:**
 ```
 cd /usr/share/elasticsearch/bin/
 ```
