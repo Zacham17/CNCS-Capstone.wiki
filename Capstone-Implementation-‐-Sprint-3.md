@@ -4,7 +4,7 @@
 The third sprint will focus on the development and implementation of a keyword recognition program/script to analyze logs and events gathered by the Elastic Stack. The ticketing system will then use what is gathered by the keyword recognition script to add notes to tickets stating if there was anything found relating to the issues brought up in the tickets submitted by users. The idea is that this will help with ticket resolution.
 
 # Objectives
-The objectives for Sprint 2 of the project are as follows:
+The objectives for Sprint 3 of the project are as follows:
 * Capstone Implementation Week 8 Reflection
 * Capstone Implementation Week 9 Reflection
 * Capstone Implementation Week 10 Reflection
