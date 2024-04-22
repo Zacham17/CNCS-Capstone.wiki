@@ -31,3 +31,9 @@ The following list of requirements are systems that I used to develop this proje
 
 
 # 2️⃣ Web Server - Django Installation and Setup
+
+
+
+
+## Resources
+Below is a list of resources covering concepts associated with this project.
