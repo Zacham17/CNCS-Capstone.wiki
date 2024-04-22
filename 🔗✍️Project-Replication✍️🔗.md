@@ -28,6 +28,8 @@ The following list of requirements are systems that I used to develop this proje
 ***
 
 # 1️⃣ Elastic Stack Server - Elastic Stack Configuration
+To begin the configuration of the Elastic Stack, the three main components, "Elasticsearch", "Kibana", and "Logstash" should be installed and configured. Use the guide linked below for instructions on how this was done for this project.
+- [[Elastic Stack (ELK) Installation]]
 
 
 # 2️⃣ Web Server - Django Installation and Setup
