@@ -75,9 +75,9 @@ The purpose of this capstone project is to demonstrate how adding SIEM functiona
 
 The following linked pages include information to setup and environment similar to what I have done for this project, develop a basic ticketing system with SIEM integration using the Elastic Stack, and use python scripts to query and parse through information from Elasticsearch.
 <h2 align="center">
-[[🔗Project Replication🔗]]
+[[🔗✍️Project Replication✍️🔗]] 
 </h2>
 
 <h2 align="center">
-[[🔗Usage Documentation🔗]]
+[[🔗📖Usage Documentation📖🔗]]
 </h2>
