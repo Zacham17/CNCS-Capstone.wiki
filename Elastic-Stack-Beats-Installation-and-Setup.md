@@ -180,16 +180,17 @@ sudo apt-get install -y filebeat
 ```
 <br>  
 
-**Step 3. Change Directory:*
+**Step 3. Change Directory:**
 ```
 cd /etc/filebeat
 ```
 <br>  
 
-4. Edit configuration:
+**Step 4. Edit filebeat configuration:**
 ``` 
 nano filebeat.yml:
 ```
+Make the following configuration changes within the filebeat.yml file:
 - Under filebeat inputs section, set “enabled:” to true
 - Under filebeat modules section, set “reload.enabled:” to true and uncomment “reload.period:”
 - Change “setup.dashboards.enabled:” to true
@@ -200,33 +201,33 @@ nano filebeat.yml:
 - Under the kibana section, add “ssl.certificate_authorities: ["/etc/kibana/certs/ca.crt"]”
 <br>  
 
-5. Change directory:
+**Step 5. Change directory:**
 ```
 cd /usr/share/filebeat/bin
 ```
 <br>  
 
-6. Test the configuration:
+**Step 6. Test the configuration:**
 ```
 ./filebeat test config -c /etc/filebeat/filebeat.yml  --path.data /var/lib/filebeat
 ``` 
-The result should say “Config OK”
+💡 The result should say “Config OK”
 <br>  
 
-7. Test the connection:
+**Step 7. Test the connection:**
 ```
 ./filebeat test output -c /etc/filebeat/filebeat.yml  --path.data /var/lib/filebeat
 ```
-There should be no errors
+💡 There should be no errors when running the command
 <br>  
 
-8. Setup dashboards:
+**Step 8. Setup dashboards for filebeat:**
 ```
 ./filebeat setup -c /etc/filebeat/filebeat.yml  --path.data /var/lib/filebeat -E "setup.dashboards.directory=/usr/share/filebeat/kibana"
 ```
 <br>  
 
-9. Enable and start filebeat:
+**Step 9. Enable and start filebeat:**
 ```
  systemctl enable filebeat
 ```
@@ -236,19 +237,23 @@ systemctl start filebeat
 <br>  
 
 ## Allow for System Logs to be read:
+Filebeat requires some additional configuration in order to gather information from logs. For this project, filebeat is configured to gather information from system logs. The following steps outline this configuration
 
-1. Edit configuration
+**Step 1. Edit configuration**
 ```
 nano /etc/filebeat/modules.d/system.yml.disabled 
 ```
+Make the following configuration changes to system.yml.disabled.
 - Under #Syslog, change “enabled:” to  true
 - Under Authorization logs, change “enabled:” to  true
 Save and close the file.
 <br>  
 
-2. Rename the system.yml.disabled file to remove the “.disabled” extension(system.yml)
-
-
+**Step 2. Rename the system.yml.disabled file to remove the “.disabled” extension(system.yml)**
+```
+mv /etc/filebeat/modules.d/system.yml.disabled /etc/filebeat/modules.d/system.yml
+```
+💡 This step tells filebeat to apply the system.yml configuration when it is run.
 
 ***
 <br>  
@@ -257,38 +262,43 @@ Save and close the file.
 # Heartbeat:
 Official Elastic Documentation can be found [here](https://www.elastic.co/guide/en/beats/heartbeat/current/setup-repositories.html)
 
+The following steps were taken to install heartbeat on the Elastic Stack Server. They outline commands used to install and configure heartbeat. Please note that the commands were all run on the Elastic Stack Server running ubuntu.
 
-1. Update packages:
+⚠️The following steps outline the installation and configuration of heartbeat on a system that already has elasticsearch installed. If you haven't completed stage 1 of the Elastic Stack Configuration, please do so before moving forward.
+
+**Step 1. Update packages:**
 ```
 sudo apt-get update
 ```
 <br>  
 
-2. Install heatbeat
+**Step 2. Install heartbeat**
 ```
 sudo apt-get install -y heartbeat-elastic
 ```
 <br>  
 
-3. Change directory:
+**Step 3. Change directory:**
 ```
 cd /etc/heartbear
 ```
 <br>  
 
-4. Edit configuration:
+**Step 4. Edit configuration:**
 ```
 nano heartbeat.yml
 ```
+Make the following changes to the heartbeat.yml file:
 - Under heartbeat.config.monitors section, set “reload.enabled:” to true and uncomment “reload.period:”
-- Example monitor config for basic http server shown below:  
+- Change the monitor config according to this example monitor config for basic http server shown below:  
 ![image](https://github.com/Zacham17/CNCS-Capstone/assets/70924115/4d218cdd-3b93-4fb6-8ccd-fd8970ea9e0b)
 <br>  
 
-- Example Elastic Rest monitor shown below:  
+- Change the elastic rest monitor configuration according to the example Elastic Rest monitor shown below:  
 ![image](https://github.com/Zacham17/CNCS-Capstone/assets/70924115/47f3abeb-cb1f-428c-874f-dcef1fa281d7)
 <br>  
 
+Continue to make following changes to the heartbeat.yml file:
 - Change “setup.dashboards.enabled:” to true
 - Uncomment the host variable under the Kibana host section. Set the address to the system with Kibana on it.
 - Make sure the host variable under the Elasticsearch Output section is set to the address of the system with Elasticsearch on it. Uncomment “protocol: https”.
@@ -296,33 +306,35 @@ nano heartbeat.yml
 - Under the username and password variables, add “ssl.certificate_authorities: ["/etc/elasticsearch/certs/ca/ca.crt"]”
 - Under the kibana section, add “ssl.certificate_authorities: ["/etc/kibana/certs/ca.crt"]”
 
-5. Change Directory:
+Save and close the configuration file.
+
+**Step 5. Change Directory:**
 ```
 /usr/share/filebeat/bin
 ```
 <br>  
 
-6. Test the config:
+**Step 6. Test the config:**
 ```
 ./heartbeat test config -c /etc/heartbeat/heartbeat.yml  --path.data /var/lib/heartbeat
 ```
- The result should say “Config OK”
+💡 The result should say “Config OK”
 <br>  
 
-7. Test the connection:
+** Step 7. Test the connection:**
 ```
 ./heartbeat test output -c /etc/heartbeat/heartbeat.yml  --path.data /var/lib/heartbeat
 ```
-There should be no errors.
+💡 There should be no errors when running the command.
 <br>  
 
-8. Setup heartbeat monitors:
+**Step 8. Setup heartbeat monitors:**
 ```
 ./heartbeat setup -c /etc/heartbeat/heartbeat.yml  --path.data /var/lib/heartbeat
 ```
 <br>  
 
-9. Enable and start heartbeat:
+**Step 9. Enable and start heartbeat:**
 ```
 systemctl enable heartbeat-elastic
 ```
