@@ -42,6 +42,9 @@ Next, we will install the Beats services for the Elastic Stack. These are servic
 
 # 2️⃣ Web Server - Django Ticketing System Web Application Development
 
+# 3️⃣ Web Server - Python Elasticsearch Query and Data Parsing Implementation
+
+
 
 
 ## Resources
