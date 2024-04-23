@@ -40,8 +40,7 @@ Next, we will install the Beats services for the Elastic Stack. These are servic
 **Stage 2:** [[Elastic Stack Beats Installation and Setup]]
 
 
-# 2️⃣ Web Server - Django Installation and Setup
-
+# 2️⃣ Web Server - Django Ticketing System Web Application Development
 
 
 
