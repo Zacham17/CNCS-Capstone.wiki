@@ -1,6 +1,8 @@
 [<-- Back to Project Replication Page](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%E2%9C%8D%EF%B8%8FProject-Replication%E2%9C%8D%EF%B8%8F%F0%9F%94%97)
 
-The following guide outlines how to install Metricbeat, Auditbeat, Heartbeat, and Filebeat for elasticsearch on the Elastic Stack server, for this project.
+The following guide outlines how to install Metricbeat, Auditbeat, Heartbeat, and Filebeat for elasticsearch on the Elastic Stack server, for this project. The beats were installed in the following order:
+
+- [Metricbeat]()
 
 # Metricbeat:
 Official Elastic Documentation for Metricbeat can be found [here](https://www.elastic.co/guide/en/beats/metricbeat/current/setup-repositories.html)
