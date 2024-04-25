@@ -1,23 +1,55 @@
 [<-- Back to Project Replication Page](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%E2%9C%8D%EF%B8%8FProject-Replication%E2%9C%8D%EF%B8%8F%F0%9F%94%97)
 
-This page covers the development of a basic ticketing system using Django. The guide I used for the basic setup of the web application and inspiration for the website code is found [here](https://medium.com/@gingerkirsch/basic-web-app-with-django-1cd947d16240).
+This page covers the development of a basic ticketing system using Django. The guide I used for the basic setup of the web application and inspiration for the website code is found at the article [here](https://medium.com/@gingerkirsch/basic-web-app-with-django-1cd947d16240), and also on the github page linked [here](https://github.com/gingerkirsch/ticketApp). I have edited the code from its original form, but used the files found in the reference links as inspiration for this web application.
 
-Before following the steps on this page, follow the instructions [here](https://github.com/Zacham17/CNCS-Capstone/wiki/Django-Installation). The following steps take place from within the virtual environment that was activated before django installation.
+Before following the steps on this page, make sure that Django is installed by following the instructions [here](https://github.com/Zacham17/CNCS-Capstone/wiki/Django-Installation-and-Setup). 
 
-1. Start a Django Project
-```django-admin startproject ticketSite```
+The following steps were taken to set up the ticketing system on the Web Server. They outline commands used, and files created/edited to develop the website. Please note that the steps taken all took place on the Web Server running ubuntu.
 
-2. Change to the Project directory that was created
-```cd ticketSite```
-This will be the directory that is operated from for the remainder of these steps. All paths specified from this point on are relative to this directory
+❗ IMPORTANT: All steps outlined below are taken from within the python virtual environment that was set up in the previous stage. Make sure that you are operating from within the virtual environment:
+```
+cd ~/ticketingSystemSite
+```
+```
+source my_env/bin/activate
+```
 
-3. Start an app called "ticketApp"
-```Python3 manage.py startapp ticketApp```
+***
 
-4. Edit the "INSTALLED_APPS" section of ticketSite/settings.py to contain an app called ticketApp.
-![image](https://github.com/Zacham17/CNCS-Capstone/assets/70924115/1c2d9944-2d49-48bb-b87f-a83f32546a32)
+**Step 1. Start a Django Project**
+```
+django-admin startproject ticketSite
+```
+<br>  
 
-5. Edit the ticketApp/models.py file to contain ticket statuses. This is done in the ticketApp/models.py file. Add the following code to the file:
+**Step 2. Change to the Project directory that was created**
+```
+cd ticketSite
+```
+❗ This will be the directory that is operated from for the remainder of these steps. All paths specified from this point on are relative to this directory
+<br>  
+
+**Step 3. Start an app called "ticketApp"** 
+```
+python3 manage.py startapp ticketApp
+```
+<br>  
+
+**4. Edit the "INSTALLED_APPS" section of ticketSite/settings.py to contain an app called ticketApp**
+```
+nano ticketSite/settings.py
+```
+Edit the INSTALLED_APPS portion of the file to look like the following:\
+![image](https://github.com/Zacham17/CNCS-Capstone/assets/70924115/1c2d9944-2d49-48bb-b87f-a83f32546a32)\
+Save and Close the file.\
+<br>  
+
+
+**Step 5. Edit the ticketApp/models.py file to contain ticket statuses:**
+```
+nano ticketApp/models.py
+```
+Add the following code to the file:
 ```
 class TicketStatus(models.TextChoices):
  TO_DO = 'To Do'
@@ -25,8 +57,19 @@ class TicketStatus(models.TextChoices):
  IN_REVIEW = 'In Review'
  DONE = 'Done'
 ```
+Save and close the file\
+<br>  
 
-6. Configure tickets so that they can be assigned to a user and contain metadata such as creation dates and update dates. This is done by adding the following code to the ticketApp/models.py
+**Step 6. Configure tickets so that they can be assigned to a user and contain metadata such as creation dates and update dates**\
+This step is done by adding the following code to the ticketApp/models.py.
+```
+nano ticketApp/models.py
+```
+Add the following line to the top of the file:
+```
+from django.contrib.auth.models import User
+```
+Add ticket definition information shown below to the file.
 ```
 class Ticket(models.Model):
  title = models.CharField(max_length=100)
@@ -36,8 +79,14 @@ class Ticket(models.Model):
  created_at = models.DateTimeField('created at', auto_now_add=True)
  updated_at = models.DateTimeField('updated at', auto_now=True)
 ```
+Save and Close the file.\
+<br>  
 
-7. Connect the ticketing system to the administrator. This is done by adding the following code to the ticketApp/admin.py file.
+**7. Connect the ticketing system to the administrator. This is done by adding the following code to the ticketApp/admin.py file.**
+```
+nano ticketApp/admin.py
+```
+Add the following code to the file.
 ```
 from django.contrib import admin
 from .models import Ticket
@@ -48,18 +97,31 @@ class TicketAdmin(admin.ModelAdmin):
   search_fields = ['title','status']
 admin.site.register(Ticket, TicketAdmin)
 ```
+Save and close the file.\
+<br>  
 
-8. Apply the changes that have been made using the commands below:
+**Step 8. Apply the changes that have been made using the commands below:** 
 ```
 python3 manage.py makemigrations
-
+```
+```
 python3 manage.py migrate
 ```
+<br>  
 
-9. Create an administrative user for the ticketing system.
-```python3 manage.py createsuperuser```
+**Step 9. Create an administrative user for the ticketing system.**
+```
+python3 manage.py createsuperuser
+```
+After running the command, follow the prompts according to your needs.\
+<br>  
 
-10. Now that an administrative interface has been configured, a more public interface can be configured. To start edit the ticketApp/urls.py file by adding the following code:
+**Step 10. Configure a public interface for the website.**\
+Now that an administrative interface has been configured, a more public interface can be configured. To start create and edit the ticketApp/urls.py:
+```
+nano ticketApp/urls.py
+```
+Add the following code to the file:
 ```
 from django.urls import path
 from . import views
@@ -68,8 +130,14 @@ urlpatterns = [
     path('ticket/<int:ticket_id>', views.ticket_by_id, name='ticket_by_id')
 ]
 ```
+Save and close the file.\
+<br>  
 
-11. The ticketSite/urls.py file also needs to be configured. Add the following code to the file:
+**Step 11. The ticketSite/urls.py file also needs to be configured**
+```
+nano ticketSite/urls.py
+```
+Add the following code to the file
 ```
 from django.contrib import admin
 from django.urls import path, include
@@ -78,8 +146,14 @@ urlpatterns = [
     path('admin/', admin.site.urls),
 ]
 ```
+Save and close the file.\
+<br>  
 
-12. Views need to be defined in order for users to actually be able to navigate to the specified URLs. The following code needs to be added to ticketApp/views.py
+**Step 12. Views need to be defined in order for users to actually be able to navigate to the specified URLs.**
+```
+nano ticketApp/views.py
+```
+The following code needs to be added to the file.
 ```
 from django.shortcuts import render
 from .models import Ticket
@@ -92,123 +166,74 @@ def ticket_by_id(request, ticket_id):
  ticket = Ticket.objects.get(pk=ticket_id)
  return render(request, 'ticket_by_id.html', {'ticket':ticket})
 ```
+Save and close the file.\
+<br>  
 
-13. Create a directory to store templates for the application to reference.
-```mkdir ticketApp/templates```
-
-14. Create html files within the created ticketApp/templates directory. The template names and associated code are as follows:<br>
-
-**base.html**
+**Step 13. Create a directory to store templates for the application to reference.**
 ```
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="UTF-8">
-  <title>{% block title %}Tickets{% endblock %}</title>
-  {% load static %}
-  <link rel="stylesheet" type="text/css" href="{% static 'css/style.css' %}">
-</head>
-<body>
-  <div class="header">
-    <a class="logo">Ticketing System</a>
-    <div class="header-right">
-      <a href="{% url 'index' %}"" class=sel>Tickets</a>
-      <a href="/admin/" class=sel>Admin Site</a>
-    </div>
-  </div>
-   <div id="body">
-   {% block content %}{% endblock %}
-  </div>
-</body>
-</html>
+mkdir ticketApp/templates
 ```
+
+**Step 14. Create HTML files within the created ticketApp/templates directory.**\
+There are three HTML files to be created within the ticketApp/templates directory. The files to be created are base.html, index.html, and ticket_by_id.html. The following three files and their contents are covered below.
+
+### 📃**base.html**\
+The base.html file specifies aspects of the web application that will remain the same across all pages. This file is referenced by other files as a base to build off of. To create the base.html file, use the command below:
+```
+nano ticketApp/templates/base.html
+```
+Add the code that is found [linked here](https://github.com/Zacham17/CNCS-Capstone/blob/main/Final%20Files/ticketSite/ticketApp/templates/base.html) to the file.\
 <br>
 
-**index.html**
-
+### 📃**index.html**\
+The index.html file specifies the main page for the website, showing a list of all helpdesk tickets and providing links to access each ticket. To create the index.html file, use the command below:
 ```
-{% extends 'base.html' %}
-{% block title %} Tickets {% endblock %}
-{% block content %}
-<table class="styled-table">
- <thead>
-  <tr>
-   <th>Ticket</th>
-   <th>Summary</th>
-   <th>Status</th>
-   <th>Assignee</th>
-   <th>Created</th>
-   <th>Last Updated</th>
-  </tr>
- </thead>
- <tbody>
-  {% for ticket in tickets %}
-  <tr>
-   <td><a href="/ticket/{{ticket.id}}">{{ticket.id}}</td>
-   <td>{{ticket.title}}</td>
-   <td>{{ticket.status}}</td>
-   <td>{{ticket.assignee}}</td>
-   <td>{{ticket.created_at}}</td>
-   <td>{{ticket.updated_at}}</td>
-  </tr>
-  {% endfor %}
- </tbody>
-</table>
-{% endblock %}
+nano ticketApp/templates/index.html
 ```
+Add the code that is found [linked here](https://github.com/Zacham17/CNCS-Capstone/blob/main/Final%20Files/ticketSite/ticketApp/templates/index.html) to the file.\
 <br>
 
-**ticket_by_id.html**
-
+### 📃**ticket_by_id.html**\
+The ticket_by_id.html file specifies the specific web pages that will be used to view each ticket and its content. To create the base.html file, use the command below:
 ```
-{% extends 'base.html' %}
-{% block title %} Ticket #{{ticket.id}} {% endblock %}
-{% block content %}
-<div class="ticket">
- <table class="styled-table">
- <h2> Ticket #{{ticket.id}}</h2>
- <tbody>
-  <tr>
-   <td>Title</td>
-   <td>{{ticket.title}}</td>
-  </tr>
-  <tr>
-   <td>Status</td>
-   <td>{{ticket.status}}</td>
-  </tr>
-  <tr>
-   <td>Assignee</td>
-   <td>{{ticket.assignee}}</td>
-  </tr>
-  <tr>
-   <td>Description</td>
-   <td>{{ticket.description}}</td>
-  </tr>
-  <tr>
-   <td>Created At</td>
-   <td>{{ticket.created_at}}</td>
-  </tr>
-  <tr>
-   <td>Updated At</td>
-   <td>{{ticket.updated_at}}</td>
-  </tr>
- </tbody>
- </table>
-</div>
-{% endblock %}
+nano ticketApp/templates/ticket_by_id.html
 ```
-15. Run the server using ```python3 manage.py runserver```. This runs the application on localhost port 8000 only. To run the application on another interface, you can specify using the following syntax: ```python3 manage.py runserver [DJANGO_HOST_IP]:[HOST_PORT]```
+Add the code that is found [linked here](https://github.com/Zacham17/CNCS-Capstone/blob/main/Final%20Files/ticketSite/ticketApp/templates/ticket_by_id.html) to the file.\
+<br>
 
-The server looks really bare bones at this point. The UI can be made nicer using a CSS file.
 
-16. Stop the running application using Ctrl-C
+**Step 15. Create the directory path ticketApp/static/css**\
+We will be adding CSS to style the web pages. To do this, we must make more directories to add to the structure of the web application to store the CSS files. The commands below should be used to make these directories.
+```
+mkdir ticketApp/static
+```
+```
+mkdir ticketApp/static/css
+```
 
-17. Create the directory path testApp/static/css:
-```mkdir testApp/static``` and ```mkdir testApp/static/css```
+**Step 16. Create and edit the file testApp/static/css/style.css**\
+A style.css file must be created to specify and apply styles to the webpages. Create the file by running the command below:
+```
+nano ticketApp/static/css/style.css
+```
+Add the code that can be found [here](https://github.com/Zacham17/CNCS-Capstone/blob/main/Final%20Files/ticketSite/ticketApp/static/css/style.css), to the file. This will add visual improvements to the website.\
+<br>  
 
-18. Create the file testApp/static/css/style.css, and add the code that can be found [here](https://github.com/gingerkirsch/ticketApp/blob/main/ticketApp/static/style.css), to the file.
+**Step 17. Add a file called output.txt to the main web application directory**
+In the future of the project, there will be a file called output.txt that contains important contents for the web page to display. For now, we will create a simple version of this file for the web page to display until we complete future steps in the project. For now, we will just add basic text to the file. To do this use the command below:
+```
+echo "Testing output file" > output.txt
+```
 
-19. Start the appliction again using ```python3 manage.py runserver [DJANGO_HOST_IP]:[HOST_PORT]```.
+**Step 18. Start the web application**
+The web application can be started using python and required an IP and port to be specified. Any open port can be used. I used port 8000 for this project. A command with the syntax below can be used:
+```
+python3 manage.py runserver [DJANGO_SERVER_IP]:[PORT]
+```
+💡 NOTE: The web application can be stopped using "Ctrl + C" at any time. It can be restarted using the same command specified above.
 
-Now the ticketing system is user friendly and has a much better looking interface.
+You have now officially finished developing the website portion of the Django Web Application. You can view the website by navigating to https://WEB_SERVER_IP:PORT. You should see the ticketing system appear in the browser. Now that the web application is configured, you can move onto the next main step of the project: "Python Elasticsearch Query and Data Parsing Implementation"
+
+
+
 
