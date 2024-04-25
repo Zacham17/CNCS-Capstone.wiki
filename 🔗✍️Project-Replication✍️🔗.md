@@ -48,8 +48,11 @@ Next, we will install the Beats services for the Elastic Stack. These are servic
 
 
 # 2️⃣ Web Server - Django Ticketing System Web Application Development
-**Stage 1:** [[Django Installation and Setup]]
+The first step of setting up the ticketing system web application is to install and setup Django. Django is a web application framework that can be used to create and host applications. Use the guide linked below to install and setup Django:\
+**Stage 1:** [[Django Installation and Setup]]\
+<br>  
 
+The second step in setting up the ticketing system is to actually develop the website components for the ticketing system. This makes up the user frontend for the project. Use the guide linked below to finish configuring the ticketing system web application and build the website components.\
 **Stage 2:** [[Ticketing System Website Development]]
 
 # 3️⃣ Web Server - Python Elasticsearch Query and Data Parsing Implementation
