@@ -1,6 +1,6 @@
 [<-- Back to Project Replication Page](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%E2%9C%8D%EF%B8%8FProject-Replication%E2%9C%8D%EF%B8%8F%F0%9F%94%97)
 
-This page covers the development of a basic ticketing system using Django. The basic setup of the web application and inspiration for the website co[here](https://medium.com/@gingerkirsch/basic-web-app-with-django-1cd947d16240).
+This page covers the development of a basic ticketing system using Django. The guide I used for the basic setup of the web application and inspiration for the website code is found [here](https://medium.com/@gingerkirsch/basic-web-app-with-django-1cd947d16240).
 
 Before following the steps on this page, follow the instructions [here](https://github.com/Zacham17/CNCS-Capstone/wiki/Django-Installation). The following steps take place from within the virtual environment that was activated before django installation.
 
