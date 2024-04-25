@@ -58,4 +58,4 @@ Next, we will install the Beats services for the Elastic Stack. These are servic
 
 
 ## Resources
-Below is a list of resources covering concepts associated with this project.
+Below is a list of resources covering concepts associated with this project, and resources used as inspiration and as guides.
