@@ -35,4 +35,5 @@ sudo systemctl enable apache2
 💡 NOTE: The output of this command should show the status as active. To test web page functionality of apache, you can open a browser from the Kali Management VM and navigate to ```http://IP_OF_WEB_SERVER```, and you should see the default apache web page.
 <br> 
 
+### Next Steps
 Apache has now been successfully installed on the Web Server and you can move onto Stage 1 of the Elastic Stack Server - Elastic Stack Configuration section of Project Replication.
