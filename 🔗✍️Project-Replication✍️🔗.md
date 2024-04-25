@@ -15,13 +15,13 @@ The following list of requirements are systems that I used to develop this proje
 
 ### Elastic Stack Server 🖥️ 
 - **Operating System:** Ubuntu 22.04.3(Jammy Jellyfish)
-- **Disk Space:** 60 GB
+- **Disk Space:** 40 GB
 - **Memory:** 8 GB
 - **Network Adapter:** NAT
 
 ### Management System ✏️ 
 - **Operating System:** Kali Linux 2023.3
-- **Disk Space:** 60 GB
+- **Disk Space:** 30 GB
 - **Memory:** 8 GB
 - **Network Adapter:** NAT
 
@@ -41,6 +41,9 @@ Next, we will install the Beats services for the Elastic Stack. These are servic
 
 
 # 2️⃣ Web Server - Django Ticketing System Web Application Development
+**Stage 1:** [[Django Installation and Setup]]
+
+**Stage 2:** [[Ticketing System Website Development]]
 
 # 3️⃣ Web Server - Python Elasticsearch Query and Data Parsing Implementation
 
