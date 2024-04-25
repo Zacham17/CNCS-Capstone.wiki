@@ -28,19 +28,22 @@ The following list of requirements are systems that I used to develop this proje
 ***
 
 # 1️⃣ Elastic Stack Server - Elastic Stack Configuration
-Before getting started, some pre-configuration in the environment involves setting up the Web Server to host a basic Apache Web Server. This is to provide an external service for the Elastic Stack to monitor for testing and demonstration purposes. The guide linked below involves the steps to install a basic apache web server on the Web Server
-**Preliminary Web Setup**: [[Web Server Apache Installation]]
-
-To begin the configuration of the Elastic Stack, the three main components, "Elasticsearch", "Kibana", and "Logstash" should be installed and configured. Use the guide linked below for instructions on how this was done for this project.\
+Before getting started, some pre-configuration in the environment involves setting up the Web Server to host a basic Apache Web Server. This is to provide an external service for the Elastic Stack to monitor for testing and demonstration purposes. The guide linked below involves the steps to install a basic apache web server on the Web Server.
 <br>  
 
-**Stage 1:** [[Elastic Stack (ELK) Installation]]
+**Preliminary Web Setup**: [[Web Server Apache Installation]]\
 <br>  
 
-Next, we will install the Beats services for the Elastic Stack. These are services that monitor different aspects of the monitored elastic stack. The beats that we will be installing are Auditbeat, Metricbeat, Heartbeat, and Filebeat. Use the guide linked below for instructions on how this was done for this project.\
+To begin the configuration of the Elastic Stack, the three main components, "Elasticsearch", "Kibana", and "Logstash" should be installed and configured. Use the guide linked below for instructions on how this was done for this project.
 <br>  
 
-**Stage 2:** [[Elastic Stack Beats Installation and Setup]]
+**Stage 1:** [[Elastic Stack (ELK) Installation]]\
+<br>  
+
+Next, we will install the Beats services for the Elastic Stack. These are services that monitor different aspects of the monitored elastic stack. The beats that we will be installing are Auditbeat, Metricbeat, Heartbeat, and Filebeat. Use the guide linked below for instructions on how this was done for this project.
+<br>  
+
+**Stage 2:** [[Elastic Stack Beats Installation and Setup]]\
 
 
 # 2️⃣ Web Server - Django Ticketing System Web Application Development
