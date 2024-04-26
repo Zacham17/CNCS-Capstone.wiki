@@ -21,6 +21,11 @@ This capstone project is a Proof of Concept(POC) project, that aims to demonstra
 
 This proof of concept project will demonstrate the integration of SIEM functionality into a ticketing system using a Django web application to simulate a ticketing system, and the Elastic Stack to integrate into the ticketing system. This will demonstrate how directly being able to view issue sources(such as downed systems or services), can improve ticket resolution times.
 
+## Table of Contents
+| Primary Section | Secondary Section |
+|--------|-------|
+| [Capstone Design](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-design) | [[Design Project 1 Complete]] <br><br> [[Design Project 2 Complete]] |
+
 <h1 align="center">
 Capstone Design
 </h1>
