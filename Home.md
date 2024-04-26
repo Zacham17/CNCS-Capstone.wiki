@@ -4,12 +4,23 @@ CNCS Capstone Wiki
 
 Welcome to the CNCS-Capstone wiki!
 
-This wiki will cover the capstone brainstorming, development, and execution processes for my CNCS Capstone Project. This repository will evolve over the course of the next year. This page contains all capstone content, including the capstone design and capstone implementation.
-
-* [Capstone Design](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-design)
-* [Capstone Implementation](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-implementation)  
-* [Final Results](https://github.com/Zacham17/CNCS-Capstone/wiki#final-results)
+This wiki will cover the capstone brainstorming, development, and execution processes for my CNCS Capstone Project. This repository will evolve over the course of the next year. This page contains all capstone content, including the capstone design, capstone implementation, and the final project results.
 <br>  
+
+<h3 align="center">
+Capstone Sections
+</h3>
+
+<div align="center">
+
+| [Capstone Design](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-design) | [Capstone Implementation](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-implementation) | [Final Results](https://github.com/Zacham17/CNCS-Capstone/wiki#final-results) |
+:--- | :---: | ---:
+
+</div>
+
+<br>  
+
+***
 
 <h1 align="center">
 Capstone Overview
@@ -22,7 +33,7 @@ This capstone project is a Proof of Concept(POC) project, that aims to demonstra
 This proof of concept project will demonstrate the integration of SIEM functionality into a ticketing system using a Django web application to simulate a ticketing system, and the Elastic Stack to integrate into the ticketing system. This will demonstrate how directly being able to view issue sources(such as downed systems or services), can improve ticket resolution times.
 
 ## Table of Contents
-| Primary Section | Secondary Section |
+| Main Project Sections | Primary Subsections |
 |--------|-------|
 | [Capstone Design](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-design) | [[Design Project 1 Complete]] <br><br> [[Design Project 2 Complete]] |
 
