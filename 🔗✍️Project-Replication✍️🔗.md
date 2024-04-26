@@ -48,17 +48,28 @@ Next, we will install the Beats services for the Elastic Stack. These are servic
 
 
 # 2️⃣ Web Server - Django Ticketing System Web Application Development
-The first step of setting up the ticketing system web application is to install and setup Django. Django is a web application framework that can be used to create and host applications. Use the guide linked below to install and setup Django:\
+The first step of setting up the ticketing system web application is to install and setup Django. Django is a web application framework that can be used to create and host applications. Use the guide linked below to install and setup Django:
+<br>  
+
 **Stage 1:** [[Django Installation and Setup]]\
 <br>  
 
-The second step in setting up the ticketing system is to actually develop the website components for the ticketing system. This makes up the user frontend for the project. Use the guide linked below to finish configuring the ticketing system web application and build the website components.\
-**Stage 2:** [[Ticketing System Website Development]]
+The second step in setting up the ticketing system is to actually develop the website components for the ticketing system. This makes up the user frontend for the project. Use the guide linked below to finish configuring the ticketing system web application and build the website components.
+<br>  
+
+**Stage 2:** [[Ticketing System Website Development]]\
+<br>  
+
 
 # 3️⃣ Web Server - Python Elasticsearch Query and Data Parsing Implementation
+One of the primary features of this project is a python script to query the data stored in Elasticsearch and another python script to parse through the data find specific information and save the output to be shown in the ticketing system website. The first step is to create the script to query the elasticsearch data.
 
+**Stage 1:** [[Elasticsearch Query Script Creation]]
 
 
 
 ## Resources
-Below is a list of resources covering concepts associated with this project, and resources used as inspiration and as guides.
+Below is a list of resources covering concepts associated with the implementation of this project, and resources used as inspiration and as guides.
+| Resource Name | Citation |
+| -------- | -------- |
+
