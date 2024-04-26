@@ -33,11 +33,12 @@ This capstone project is a Proof of Concept(POC) project, that aims to demonstra
 This proof of concept project will demonstrate the integration of SIEM functionality into a ticketing system using a Django web application to simulate a ticketing system, and the Elastic Stack to integrate into the ticketing system. This will demonstrate how directly being able to view issue sources(such as downed systems or services), can improve ticket resolution times.
 
 ## Table of Contents
+The table of contents below contains the links for the main sections of this project.
 | Main Project Sections | Primary Subsections |
 |--------|-------|
 | [Capstone Design](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-design) | [[Design Project 1 Complete]] <br><br> [[Design Project 2 Complete]] |
 | [Capstone Implementation](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-implementation) | [[Dependency Table]] <br><br> [Sprint 1](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-1) <br> [Sprint 2](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-2) <br> [Sprint 3](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-3) <br> [Sprint 4](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-4) | 
-| [Final Results](https://github.com/Zacham17/CNCS-Capstone/wiki#final-results) |
+| [Final Results](https://github.com/Zacham17/CNCS-Capstone/wiki#final-results) | [Project Replication](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%E2%9C%8D%EF%B8%8FProject-Replication%E2%9C%8D%EF%B8%8F%F0%9F%94%97) <br><br> [Usage Documentation](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%F0%9F%93%96Usage-Documentation%F0%9F%93%96%F0%9F%94%97) |
 
 <h1 align="center">
 Capstone Design
