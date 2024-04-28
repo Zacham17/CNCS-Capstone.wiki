@@ -177,7 +177,7 @@ mkdir ticketApp/templates
 **Step 14. Create HTML files within the created ticketApp/templates directory.**\
 There are three HTML files to be created within the ticketApp/templates directory. The files to be created are base.html, index.html, and ticket_by_id.html. The following three files and their contents are covered below.
 
-### 📃**base.html**\
+### 📃**base.html**
 The base.html file specifies aspects of the web application that will remain the same across all pages. This file is referenced by other files as a base to build off of. To create the base.html file, use the command below:
 ```
 nano ticketApp/templates/base.html
@@ -185,7 +185,7 @@ nano ticketApp/templates/base.html
 Add the code that is found [linked here](https://github.com/Zacham17/CNCS-Capstone/blob/main/Final%20Files/ticketSite/ticketApp/templates/base.html) to the file.\
 <br>
 
-### 📃**index.html**\
+### 📃**index.html**
 The index.html file specifies the main page for the website, showing a list of all helpdesk tickets and providing links to access each ticket. To create the index.html file, use the command below:
 ```
 nano ticketApp/templates/index.html
@@ -193,7 +193,7 @@ nano ticketApp/templates/index.html
 Add the code that is found [linked here](https://github.com/Zacham17/CNCS-Capstone/blob/main/Final%20Files/ticketSite/ticketApp/templates/index.html) to the file.\
 <br>
 
-### 📃**ticket_by_id.html**\
+### 📃**ticket_by_id.html**
 The ticket_by_id.html file specifies the specific web pages that will be used to view each ticket and its content. To create the base.html file, use the command below:
 ```
 nano ticketApp/templates/ticket_by_id.html
