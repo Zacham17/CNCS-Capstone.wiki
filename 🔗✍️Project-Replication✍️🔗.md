@@ -66,6 +66,8 @@ One of the primary features of this project is a python script to query the data
 
 **Stage 1:** [[Elasticsearch Query Script Creation]]
 
+**Stage 2:** [[Elasticsearch Data Parsing Script]]
+
 
 
 ## Resources
