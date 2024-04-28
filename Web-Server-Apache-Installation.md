@@ -36,4 +36,4 @@ sudo systemctl enable apache2
 <br> 
 
 ### Next Steps
-Apache has now been successfully installed on the Web Server and you can move onto Stage 1 of the Elastic Stack Server - Elastic Stack Configuration section of Project Replication.
+Apache has now been successfully installed on the Web Server and you can move onto Stage 1 of the Elastic Stack Server - Elastic Stack Configuration section on the [Project Replication Page](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%E2%9C%8D%EF%B8%8FProject-Replication%E2%9C%8D%EF%B8%8F%F0%9F%94%97). 
