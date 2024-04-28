@@ -46,6 +46,11 @@ Next, we will install the Beats services for the Elastic Stack. These are servic
 **Stage 2:** [[Elastic Stack Beats Installation and Setup]]\
 <br>  
 
+Next, we want to add the heartbeat index to the elasticsearch dataset and create a dashboard for it. Use the guide linked for instructions on how to do this.
+<br>  
+
+**Stage 3:** [[Add Heartbeat Index and Dashboard]]
+
 
 # 2️⃣ Web Server - Django Ticketing System Web Application Development
 The first step of setting up the ticketing system web application is to install and setup Django. Django is a web application framework that can be used to create and host applications. Use the guide linked below to install and setup Django:
