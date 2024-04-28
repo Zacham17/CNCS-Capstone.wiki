@@ -13,8 +13,8 @@ Capstone Sections
 
 <div align="center">
 
-| [Capstone Overview](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-overview) | [Capstone Design](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-design) | [Capstone Implementation](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-implementation) | [Final Results](https://github.com/Zacham17/CNCS-Capstone/wiki#final-results) |
-| :--- | :---: | :---: | ---:
+| 🏠[Repo Landing Page](https://github.com/Zacham17/CNCS-Capstone) | 📓[Capstone Overview](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-overview) | 🧠[Capstone Design](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-design) | ✏️[Capstone Implementation](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-implementation) | 🏆[Final Results](https://github.com/Zacham17/CNCS-Capstone/wiki#final-results) |
+| :--- | :---: | :---: | :---: | ---: |
 
 </div>
 
