@@ -2,6 +2,7 @@
 
 This page covers the development of a script to query data collected by Elasticsearch and stored in its indexes. The steps to create the script and an explanation of its usage and incorporation into the project are shown below.
 
+
 **Step 1: Create a directory to store the query script**
 ```
 mkdir ~/ElasticData
