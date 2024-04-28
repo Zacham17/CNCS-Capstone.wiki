@@ -1,6 +1,6 @@
 **All navigation for this wiki can be done through the wiki pages for themselves. This is a more intuitive navigation method than scrolling through the side bar. Enjoy easy navigation!!!**
 
-You are welcome to use the default sidebar if you prefer to do so.
+You are welcome to use the default sidebar(above this one) if you prefer to do so.
 
 You can also use the links below for easy Navigation to some of the main pages:
 ## [Home Page](https://github.com/Zacham17/CNCS-Capstone/wiki)🏠 
