@@ -233,7 +233,7 @@ python3 manage.py runserver [DJANGO_SERVER_IP]:[PORT]
 💡 NOTE: The web application can be stopped using "Ctrl + C" at any time. It can be restarted using the same command specified above.
 
 ### End Notes
-You have now officially finished developing the website portion of the Django Web Application. You can view the website by navigating to https://WEB_SERVER_IP:PORT. You should see the ticketing system appear in the browser. Now that the web application is configured, you can move onto the next main step of the project: "Python Elasticsearch Query and Data Parsing Implementation"
+You have now officially finished developing the website portion of the Django Web Application. You can view the website by navigating to https://WEB_SERVER_IP:PORT. You should see the ticketing system appear in the browser. Now that the web application is configured, you can move onto the next main step of the project: "Python Elasticsearch Query and Data Parsing Implementation", on the [Project Replication Page](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%E2%9C%8D%EF%B8%8FProject-Replication%E2%9C%8D%EF%B8%8F%F0%9F%94%97). 
 
 
 
