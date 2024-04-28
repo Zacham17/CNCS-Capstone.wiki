@@ -14,6 +14,7 @@ You can also use the links below for easy Navigation to some of the main pages:
 ***
 
 ## [Capstone Implementation](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-implementation)✏️ 
+- ### [[Dependency Table]]
 - ### [🔗Sprint 1](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-1)
 - ### [🔗Sprint 2](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-2)
 - ### [🔗Sprint 3](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-3)
