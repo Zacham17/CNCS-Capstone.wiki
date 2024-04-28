@@ -2,7 +2,7 @@
 
 You are also welcome to use the default 
 
-You can also use the links below for easy Navigation to some of the main pages:\
+You can also use the links below for easy Navigation to some of the main pages:
 ## [Home Page](https://github.com/Zacham17/CNCS-Capstone/wiki)
 
 ***
@@ -20,3 +20,5 @@ You can also use the links below for easy Navigation to some of the main pages:\
 - ### [🔗Sprint 4](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-4)
 
 ***
+
+## [Final Results](https://github.com/Zacham17/CNCS-Capstone/wiki#final-results)
