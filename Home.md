@@ -4,7 +4,7 @@ CNCS Capstone Wiki
 
 Welcome to the CNCS-Capstone wiki!
 
-This wiki will cover the capstone brainstorming, development, and execution processes for my CNCS Capstone Project. This repository will evolve over the course of the next year. This page contains all capstone content, including the capstone design, capstone implementation, and the final project results.
+This wiki covers the capstone brainstorming, development, and execution processes for my CNCS Capstone Project, which is a proof of concept Ticketing System with SIEM System Integration. This page contains all capstone content, including the capstone design, capstone implementation, and the final project results.
 <br>  
 
 <h3 align="center">
