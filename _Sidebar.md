@@ -29,7 +29,7 @@ You can also use the links below for easy Navigation to some of the main pages:
 
 ## [Project Code](https://github.com/Zacham17/CNCS-Capstone)
 - ### [Final Code](https://github.com/Zacham17/CNCS-Capstone/tree/main/Final%20Files)
-> - [Sprint 1 Code](https://github.com/Zacham17/CNCS-Capstone/tree/main/Implementation%20Sprint%201)
-> - [Sprint 3 Code](https://github.com/Zacham17/CNCS-Capstone/tree/main/Implementation%20Sprint%203)
-> - [Sprint 4 Code](https://github.com/Zacham17/CNCS-Capstone/tree/main/Implementation%20Sprint%204)
+  - [Sprint 1 Code](https://github.com/Zacham17/CNCS-Capstone/tree/main/Implementation%20Sprint%201)
+  - [Sprint 3 Code](https://github.com/Zacham17/CNCS-Capstone/tree/main/Implementation%20Sprint%203)
+  - [Sprint 4 Code](https://github.com/Zacham17/CNCS-Capstone/tree/main/Implementation%20Sprint%204)
 
