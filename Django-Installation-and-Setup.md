@@ -40,4 +40,4 @@ source my_env/bin/activate
 pip install django
 ```
 
-You have now officially installed Django on the Web server. Please move on to Stage 2 of Django Ticketing System Web Application Development to set up Django application to host the ticketing system web application. 
+You have now officially installed Django on the Web server. Please move on to Stage 2 of Django Ticketing System Web Application Development on the [Project Replication Page](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%E2%9C%8D%EF%B8%8FProject-Replication%E2%9C%8D%EF%B8%8F%F0%9F%94%97) to set up Django application to host the ticketing system web application. 
