@@ -348,4 +348,4 @@ systemctl start heartbeat-elastic
 ```
 
 ### End Notes:
-Congratulations! You've completed the second portion of replicating this project by installing beats. You can move onto the next main step of the project, for Django setup and configuration, on the [Project Replication Page](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%E2%9C%8D%EF%B8%8FProject-Replication%E2%9C%8D%EF%B8%8F%F0%9F%94%97). 
+Congratulations! You've completed the second portion of replicating this project by installing beats. You can move onto the next stage of setting up the elastic stack, on the [Project Replication Page](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%E2%9C%8D%EF%B8%8FProject-Replication%E2%9C%8D%EF%B8%8F%F0%9F%94%97). 
