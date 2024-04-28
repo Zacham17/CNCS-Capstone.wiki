@@ -3,17 +3,17 @@
 You are welcome to use the default sidebar if you prefer to do so.
 
 You can also use the links below for easy Navigation to some of the main pages:
-## [Home Page](https://github.com/Zacham17/CNCS-Capstone/wiki)
+## [Home Page](https://github.com/Zacham17/CNCS-Capstone/wiki)🏠 
 
 ***
 
-## [Capstone Design](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-design)
+## [Capstone Design](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-design)🧠 
 - ### [[Design Project 1 Complete]]
 - ### [[Design Project 2 Complete]]
 
 ***
 
-## [Capstone Implementation](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-implementation)
+## [Capstone Implementation](https://github.com/Zacham17/CNCS-Capstone/wiki#capstone-implementation)✏️ 
 - ### [🔗Sprint 1](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-1)
 - ### [🔗Sprint 2](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-2)
 - ### [🔗Sprint 3](https://github.com/Zacham17/CNCS-Capstone/wiki/Capstone-Implementation-%E2%80%90-Sprint-3)
@@ -21,7 +21,7 @@ You can also use the links below for easy Navigation to some of the main pages:
 
 ***
 
-## [Final Results](https://github.com/Zacham17/CNCS-Capstone/wiki#final-results)
+## [Final Results](https://github.com/Zacham17/CNCS-Capstone/wiki#final-results)🏆 
 - ### [Project Replication](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%E2%9C%8D%EF%B8%8FProject-Replication%E2%9C%8D%EF%B8%8F%F0%9F%94%97)
 - ### [Usage Documentation](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%F0%9F%93%96Usage-Documentation%F0%9F%93%96%F0%9F%94%97)
 
