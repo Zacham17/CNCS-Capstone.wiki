@@ -67,8 +67,10 @@ The second step in setting up the ticketing system is to actually develop the we
 # 3️⃣ Web Server - Python Elasticsearch Query and Data Parsing Implementation
 One of the primary features of this project is a python script to query the data stored in Elasticsearch and another python script to parse through the data find specific information and save the output to be shown in the ticketing system website. The first step is to create the script to query the elasticsearch data.
 
+The first step in this section is to develop a python script to query elasticsearch data to later be queried and output into the website. The guide linked below includes steps to create the script used to do this:\
 **Stage 1:** [[Elasticsearch Query Script Creation]]
 
+The second step in this section is to develop a python script to read through and interpret the elasticsearch data into a readable output that shows useful information that is specified in the script. The guide linked below includes steps to create the script used to do this:\
 **Stage 2:** [[Elasticsearch Data Parsing Script]]
 
 
