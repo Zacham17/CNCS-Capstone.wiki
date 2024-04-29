@@ -3,9 +3,12 @@ CNCS Capstone Wiki<br>
 Ticketing System with SIEM Integration
 </h1>
 
+<p align="center">
 Welcome to the CNCS-Capstone wiki!
-
+</p>
+<p align="center">
 This wiki covers the capstone brainstorming, development, and execution processes for my CNCS Capstone Project, which is a proof of concept Ticketing System with SIEM System Integration. This page contains all capstone content, including the capstone design, capstone implementation, and the final project results.
+</p>
 <br>  
 
 <h3 align="center">
