@@ -16,7 +16,7 @@ You should be met with an Elastic log in page. By default, the username is "elas
 ## Adding the Heartbeat Index:
 **Step 1:** After logging into Kibana, in the left pane, under analytics, select "Discover"
 
-**Step 2:** Click the dropdown that has the name of a beats index on it. Then select, "Create a Data View", as shown in the screenshot below: 
+**Step 2:** Click the dropdown that has the name of a beats index on it. Then select, "Create a Data View", as shown in the screenshot below:\
 ![image](https://github.com/Zacham17/CNCS-Capstone/assets/70924115/b9315b12-7e03-441f-a142-4071fd809bae)
 
 **Step 3:** In the "index pattern" field, type ```heartbeat-*```. Then click "Save data view to kibana". This is shown in the image below:\
