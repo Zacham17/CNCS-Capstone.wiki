@@ -182,8 +182,22 @@ The base.html file specifies aspects of the web application that will remain the
 ```
 nano ticketApp/templates/base.html
 ```
-Add the code that is found [linked here](https://github.com/Zacham17/CNCS-Capstone/blob/main/Final%20Files/ticketSite/ticketApp/templates/base.html) to the file.\
-<br>
+Add the code that is found [linked here](https://github.com/Zacham17/CNCS-Capstone/blob/main/Final%20Files/ticketSite/ticketApp/templates/base.html) to the file.
+> ❗ You will have to change some of the lines so pay attention to comments in the code:
+You will have to update the iframe code in the sidebar section of the html code to reflect the iframes for your kibana dashboards. The snippet of code below is an example of what will need to be changed:
+```
+    <div id="page1" class="page-content">
+      <!-- Page 1 Header -->
+      <div class="page-header">
+        <h2>Filebeat Syslog</h2>
+      </div>
+      <!-- Content for Page 1 -->
+      <iframe src="ADD YOUR KIBANA IFRAME CODE HERE"></iframe> //ADD IFRAME TO THIS LINE
+    </div>
+```
+
+To get the iFrame code for a kibana dashboard, On any dashboard in the web browser, click "Share" > "Embed Code". Then select "Saved Object" and click "Copy iFrame Code" to copy the iframe code to your clipboard. You can paste this code directly into the iframe tag in the html code.
+
 
 ### 📃**index.html**
 The index.html file specifies the main page for the website, showing a list of all helpdesk tickets and providing links to access each ticket. To create the index.html file, use the command below:
