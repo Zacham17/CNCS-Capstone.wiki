@@ -82,6 +82,22 @@ The second step in this section is to develop a python script to read through an
 
 ## Resources
 Below is a list of resources covering concepts associated with the implementation of this project, and resources used as inspiration and as guides.
-| Resource Name | Citation |
-| -------- | -------- |
+| Entry | Citation |
+|-------|----------------------|
+| 1     | Auditbeat Reference. (n.d.). In Elastic. Retrieved April 29, 2024, from [https://www.elastic.co/guide/en/beats/auditbeat/](https://www.elastic.co/guide/en/beats/auditbeat/) |
+| 2     | Elasticsearch - Beats - YouTube. (n.d.). In www.youtube.com. Retrieved April 29, 2024, from [https://www.youtube.com/playlist?list=PLPatHYWw1RVvx7Zk6QXTOxv-BQXFTksMB](https://www.youtube.com/playlist?list=PLPatHYWw1RVvx7Zk6QXTOxv-BQXFTksMB) |
+| 3     | Evermight Tech. (2023). Install Elasticsearch + Kibana 8.x with Self-Signed SSL. In YouTube. YouTube. [https://www.youtube.com/watch?v=OYS0hzPDgp4](https://www.youtube.com/watch?v=OYS0hzPDgp4) |
+| 4     | Filebeat Reference. (n.d.). In Elastic. Retrieved April 29, 2024, from [https://www.elastic.co/guide/en/beats/filebeat/](https://www.elastic.co/guide/en/beats/filebeat/) |
+| 5     | gingerkirsch/ticketApp. (2023). [https://github.com/gingerkirsch/ticketApp](https://github.com/gingerkirsch/ticketApp) |
+| 6     | Heartbeat Reference. (n.d.). In Elastic. Retrieved April 29, 2024, from [https://www.elastic.co/guide/en/beats/heartbeat/](https://www.elastic.co/guide/en/beats/heartbeat/) |
+| 7     | Install Elasticsearch with Debian Package. (n.d.). In Elastic. Retrieved April 29, 2024, from [https://www.elastic.co/guide/en/elasticsearch/reference/8.10/deb.html](https://www.elastic.co/guide/en/elasticsearch/reference/8.10/deb.html) |
+| 8     | Install Kibana with Debian package. (n.d.). In Elastic. Retrieved April 29, 2024, from [https://www.elastic.co/guide/en/kibana/8.12/deb.html](https://www.elastic.co/guide/en/kibana/8.12/deb.html) |
+| 9     | Kibana—your window into Elastic. (n.d.). In Elastic. Retrieved April 29, 2024, from [https://www.elastic.co/guide/en/kibana/8.10/introduction.html](https://www.elastic.co/guide/en/kibana/8.10/introduction.html) |
+| 10    | Logstash Introduction. (n.d.). In Elastic. Retrieved April 29, 2024, from [https://www.elastic.co/guide/en/logstash/8.10/introduction.html](https://www.elastic.co/guide/en/logstash/8.10/introduction.html) |
+| 11    | Metricbeat Reference. (n.d.). In Elastic. Retrieved April 29, 2024, from [https://www.elastic.co/guide/en/beats/metricbeat/](https://www.elastic.co/guide/en/beats/metricbeat/) |
+| 12    | Overview. (n.d.). In Elastic. Retrieved April 29, 2024, from [https://www.elastic.co/guide/en/elastic-stack/current/overview.html](https://www.elastic.co/guide/en/elastic-stack/current/overview.html) |
+| 13    | Sankova, S. (2021). Basic web app with Django. In Medium. [https://medium.com/@gingerkirsch/basic-web-app-with-django-1cd947d16240](https://medium.com/@gingerkirsch/basic-web-app-with-django-1cd947d16240) |
+| 14    | What are Beats? (n.d.). In Elastic. Retrieved April 29, 2024, from [https://www.elastic.co/guide/en/beats/libbeat/8.10/beats-reference.html](https://www.elastic.co/guide/en/beats/libbeat/8.10/beats-reference.html) |
+| 15    | What is Elasticsearch? (n.d.). In Elastic. Retrieved April 29, 2024, from [https://www.elastic.co/guide/en/elasticsearch/reference/8.10/elasticsearch-intro.html](https://www.elastic.co/guide/en/elasticsearch/reference/8.10/elasticsearch-intro.html) |
+
 
