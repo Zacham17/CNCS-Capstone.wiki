@@ -1,5 +1,6 @@
 <h1 align="center">
-CNCS Capstone Wiki
+CNCS Capstone Wiki<br>
+Ticketing System with SIEM Integration
 </h1>
 
 Welcome to the CNCS-Capstone wiki!
