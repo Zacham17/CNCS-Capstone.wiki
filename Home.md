@@ -13,7 +13,7 @@ This wiki covers the capstone brainstorming, development, and execution processe
 
 <h2 align="center">
 Capstone Sections
-</h3>
+</h2>
 
 <div align="center">
 
