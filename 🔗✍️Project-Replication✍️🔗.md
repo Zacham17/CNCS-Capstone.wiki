@@ -1,8 +1,6 @@
 [<-- Back to Wiki Main Page](https://github.com/Zacham17/CNCS-Capstone/wiki)
 
-UNFINISHED
-
-This page will contain various guides on how to replicate the final result for this capstone project. 
+This page contains various guides on how to replicate the final result for this capstone project. 
 
 ## Requirements
 The following list of requirements are systems that I used to develop this project. You are welcome to experiment with using different systems, but I would recommend using the systems listed below to ensure functionality of the project. I used VMWare Workstation Pro to build the environment for this project. The VMs I used, and their specifications are listed below. The steps outlined in this page rely on having an environment already set up.
