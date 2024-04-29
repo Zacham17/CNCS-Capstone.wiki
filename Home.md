@@ -55,7 +55,7 @@ The table of contents below contains the links for the main sections of this pro
 <h1 align="center">
 Capstone Design
 </h1>
-Here you can find quick access to different stages of my Capstone Development process
+Here you can find quick access to different stages of my Capstone Development process. Capstone Design involves the brainstorming and planning of the project. In this phase of the project, my ideas evolved to eventually lead the project to be a Ticketing System with SIEM System Integration. The following linked pages include the ideas, brainstorming, and processes that were involved in the design portion of this project. The milestones include work done and developments made along the way.
 
 ## Brainstorming
 
@@ -80,7 +80,7 @@ Here you can find quick access to different stages of my Capstone Development pr
 <h1 align="center">
 Capstone Implementation
 </h1>
-Here you can find quick access to different stages of my Capstone Development process.
+Here you can find quick access to different stages of my Capstone Implementation process. Capstone implementation involves the setup, development, implementation, and execution of the project. This phase was split up across four sprints, each working closer towards the end of the project. The end goal of this phase is to have a Proof of concept system developed to demonstrate how SIEM integration into a ticketing system can help with ticket resolution and issue identification.
 <br>  
 
 Linked below is a dependency table, consisting of what the project will require in order to be successful.
