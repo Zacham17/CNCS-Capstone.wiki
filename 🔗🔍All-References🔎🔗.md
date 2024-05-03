@@ -20,6 +20,7 @@ Below is a list of resources covering concepts associated with the implementatio
 | 14    | What are Beats? (n.d.). In Elastic. Retrieved April 29, 2024, from [https://www.elastic.co/guide/en/beats/libbeat/8.10/beats-reference.html](https://www.elastic.co/guide/en/beats/libbeat/8.10/beats-reference.html) |
 | 15    | What is Elasticsearch? (n.d.). In Elastic. Retrieved April 29, 2024, from [https://www.elastic.co/guide/en/elasticsearch/reference/8.10/elasticsearch-intro.html](https://www.elastic.co/guide/en/elasticsearch/reference/8.10/elasticsearch-intro.html) |
 
+***
 
 # Project Design Resources:
 Below is a list of resources used to assist in designing this project and the development of ideas.
