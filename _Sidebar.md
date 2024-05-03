@@ -25,6 +25,7 @@ You can also use the links below for easy Navigation to some of the main pages:
 ## [Final Results](https://github.com/Zacham17/CNCS-Capstone/wiki#final-results)🏆 
 - ### [Project Replication](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%E2%9C%8D%EF%B8%8FProject-Replication%E2%9C%8D%EF%B8%8F%F0%9F%94%97)
 - ### [Usage Documentation](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%F0%9F%93%96Usage-Documentation%F0%9F%93%96%F0%9F%94%97)
+- ### [All References](https://github.com/Zacham17/CNCS-Capstone/wiki/%F0%9F%94%97%F0%9F%94%8DAll-References%F0%9F%94%8E%F0%9F%94%97)
 
 ***
 
